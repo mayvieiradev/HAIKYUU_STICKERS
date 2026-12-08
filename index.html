@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seu álbum digital de figurinhas de Haikyuu!!">
+  <title>Início | HAIKYUU STICKERS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600;700&family=Bangers&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+  <!-- Cabeçalho compartilhado com as páginas já existentes -->
+  <header class="topbar">
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="brand-mark" href="inicial.html" aria-label="Haikyuu Stickers — Início"><img src="logo-haikyuustickers.png" alt="Logo Haikyuu Stickers"></a>
+      <a class="nav-button active" href="inicial.html"><i data-lucide="house"></i><span>Início</span></a>
+      <a class="nav-button" href="colecao.html"><i data-lucide="layers"></i><span>Coleção</span></a>
+      <a class="nav-button" href="favoritos.html"><i data-lucide="heart"></i><span>Favoritos</span></a>
+      <a class="nav-button" href="loja.html"><i data-lucide="shopping-bag"></i><span>Loja</span></a>
+      <a class="nav-button" href="carrinho.html"><i data-lucide="shopping-cart"></i><span>Carrinho</span></a>
+    </nav>
+    <div class="header-right">
+      <div class="quick-tools" aria-label="Personalização e acessibilidade">
+        <button class="tool-button" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema"><i data-lucide="moon"></i></button>
+        <button class="tool-button" id="font-decrease" type="button" aria-label="Diminuir texto" title="Diminuir texto">A−</button>
+        <button class="tool-button" id="font-increase" type="button" aria-label="Aumentar texto" title="Aumentar texto">A+</button>
+        <button class="tool-button" id="contrast-toggle" type="button" aria-label="Ativar alto contraste" title="Alto contraste"><i data-lucide="contrast"></i></button>
+      </div>
+      <a class="profile-button" href="PerfilUsuario.html" aria-label="Abrir meu perfil">
+        <span class="profile-image image-placeholder avatar"><img src="iconperfilLEVI.jpe" alt="Foto do perfil"></span>
+      </a>
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">☰</label>
+    </div>
+  </header>
+
+  <main class="home-page">
+    <!-- Banner principal: apresentação do álbum digital -->
+    <section class="home-hero reveal-on-scroll">
+      <div class="home-hero-copy">
+        <span class="home-overline">HAIKYUU STICKERS · ÁLBUM DIGITAL</span>
+        <h1>SEU ÁLBUM.<br><em>SUA JORNADA.</em></h1>
+        <p>Reúna seus jogadores favoritos, complete as coleções dos times e acompanhe cada conquista no universo de Haikyuu!!</p>
+        <div class="home-hero-actions">
+          <a class="home-primary-btn" href="colecao.html">EXPLORAR ÁLBUNS <i data-lucide="arrow-right"></i></a>
+          <a class="home-secondary-btn" href="#como-funciona">COMO FUNCIONA?</a>
+        </div>
+      </div>
+      <div class="home-hero-art">
+        <div class="hero-art-circle"></div>
+        <div class="hero-speed-lines"></div>
+        <img src="Haikyuu-PNG-Picture.png" alt="Times de Haikyuu">
+        <span class="hero-sticker hero-sticker-top"><i data-lucide="volleyball"></i> COLETE TODOS!</span>
+        <span class="hero-sticker hero-sticker-bottom">#HAIKYUU</span>
+      </div>
+      <span class="hero-spark spark-one">✦</span><span class="hero-spark spark-two">✦</span>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="home-section how-section reveal-on-scroll" id="como-funciona">
+      <div class="home-heading">
+        <div class="heading-title"><span class="heading-symbol">✦</span><div><p class="home-eyebrow">COMECE SUA COLEÇÃO</p><h2>COMO FUNCIONA NOSSA COLEÇÃO?</h2><p>Sua jornada para completar o álbum é simples!</p></div></div>
+        <a class="home-outline-link" href="sobre.html">SAIBA MAIS <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div><h3>Escolha seu<br>álbum favorito</h3><p>Explore os times e comece sua coleção!</p></div><div class="step-illustration step-album"><i data-lucide="book-open"></i><i data-lucide="volleyball"></i></div></article>
+        <article class="step-card"><span class="step-number">02</span><div><h3>Adquira pacotes<br>de figurinhas</h3><p>Visite nossa loja e descubra novos pacotes.</p></div><div class="step-illustration step-packs"><i data-lucide="package"></i><i data-lucide="package"></i></div></article>
+        <article class="step-card"><span class="step-number">03</span><div><h3>Registre suas<br>figurinhas</h3><p>Envie uma imagem ou digite o código da figurinha.</p></div><div class="step-illustration step-register"><i data-lucide="smartphone"></i><i data-lucide="scan-qr-code"></i></div></article>
+        <article class="step-card"><span class="step-number">04</span><div><h3>Complete seu<br>álbum!</h3><p>Acompanhe seu progresso e conquiste tudo!</p></div><div class="step-illustration step-trophy"><i data-lucide="trophy"></i></div></article>
+      </div>
+    </section>
+
+    <!-- Cadastro com dois modais sobrepostos -->
+    <section class="register-banner reveal-on-scroll">
+      <div class="register-copy"><p class="home-eyebrow">SUA COLEÇÃO ESTÁ CRESCENDO?</p><h2>CADASTRE<br>SUAS FIGURINHAS!</h2><p>Já adquiriu seus pacotes? Registre suas figurinhas de forma rápida e fácil!</p></div>
+      <button class="register-option" type="button" data-open-modal="image-modal">
+        <i data-lucide="image-plus"></i><strong>Enviar imagem</strong><span>Selecione uma foto da sua figurinha.</span><b><i data-lucide="upload"></i> ENVIAR IMAGEM</b>
+      </button>
+      <button class="register-option" type="button" data-open-modal="code-modal">
+        <i data-lucide="keyboard"></i><strong>Inserir código</strong><span>Digite o código impresso na figurinha.</span><b><i data-lucide="hash"></i> DIGITAR CÓDIGO</b>
+      </button>
+      <div class="register-character"><img src="kagscutie2.png" alt="Kageyama em versão chibi"></div>
+    </section>
+
+    <!-- Meus álbuns -->
+    <section class="home-section albums-section reveal-on-scroll">
+      <div class="home-heading">
+        <div class="heading-title"><span class="heading-icon"><i data-lucide="book-open"></i></span><div><p class="home-eyebrow">CONTINUE DE ONDE PAROU</p><h2>MEUS ÁLBUNS</h2><p>Acompanhe o progresso das suas coleções.</p></div></div>
+        <a class="home-outline-link" href="colecao.html">VER TODOS OS ÁLBUNS <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="albums-grid">
+        <article class="album-card" data-album-team="karasuno">
+          <div class="album-cover cover-karasuno"><img src="Karasuno.jpeg" alt="Personagem de Haikyuu em arte do álbum"><span>KARASUNO</span></div>
+          <div class="album-card-body"><h3>Karasuno</h3><p><strong data-album-count>0</strong> / <span data-album-max>16</span> figurinhas</p><div class="progress-track"><span data-album-fill style="width:0%"></span></div><small data-album-percent>0% completo</small><a href="album.html?team=karasuno">ACESSAR ÁLBUM <i data-lucide="arrow-right"></i></a></div>
+        </article>
+        <article class="album-card" data-album-team="nekoma">
+          <div class="album-cover cover-nekoma"><img src="Nekoma.jpeg" alt="Arte de personagem para o álbum Nekoma"><span>NEKOMA</span></div>
+          <div class="album-card-body"><h3>Nekoma</h3><p><strong data-album-count>0</strong> / <span data-album-max>16</span> figurinhas</p><div class="progress-track"><span data-album-fill style="width:0%"></span></div><small data-album-percent>0% completo</small><a href="album.html?team=nekoma">ACESSAR ÁLBUM <i data-lucide="arrow-right"></i></a></div>
+        </article>
+        <article class="album-card" data-album-team="aoba">
+          <div class="album-cover cover-aoba"><img src="aobajohsai.jpeg" alt="Arte de personagem para o álbum Aoba Johsai"><span>AOBA JOHSAI</span></div>
+          <div class="album-card-body"><h3>Aoba Johsai</h3><p><strong data-album-count>0</strong> / <span data-album-max>16</span> figurinhas</p><div class="progress-track"><span data-album-fill style="width:0%"></span></div><small data-album-percent>0% completo</small><a href="album.html?team=aoba">ACESSAR ÁLBUM <i data-lucide="arrow-right"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Destaques e loja -->
+    <section class="home-bottom-grid reveal-on-scroll">
+      <div class="featured-panel">
+        <div class="home-heading compact-heading"><div class="heading-title"><span class="heading-icon"><i data-lucide="crown"></i></span><div><h2>FIGURINHAS EM DESTAQUE</h2><p>Conheça alguns personagens incríveis!</p></div></div><a class="home-outline-link" href="colecao.html">VER TODAS <i data-lucide="arrow-right"></i></a></div>
+        <div class="featured-stickers">
+          <a href="jogador.html?team=karasuno&player=tobio-kageyama"><img src="kags-1.jpg" alt="Kageyama Tobio"><span>KAGEYAMA</span></a>
+          <a href="colecao.html"><img src="oikawa.jpeg" alt="Personagem de Haikyuu"><span>DESTAQUE</span></a>
+          <a href="colecao.html"><img src="colecao.jpeg" alt="Personagem de Haikyuu"><span>COLEÇÃO</span></a>
+          <a href="colecao.html"><img src="kuroo_careca.jpeg" alt="Personagem de Haikyuu"><span>RARIDADE</span></a>
+          <a href="colecao.html"><img src="bh.jpeg" alt="Personagem de Haikyuu"><span>ESPECIAL</span></a>
+        </div>
+      </div>
+      <div class="shop-panel">
+        <div class="home-heading compact-heading"><div class="heading-title"><span class="heading-icon"><i data-lucide="shopping-bag"></i></span><div><h2>NOVIDADES DA LOJA</h2><p>Garanta seus produtos favoritos!</p></div></div><a class="home-outline-link" href="loja.html">VER LOJA <i data-lucide="arrow-right"></i></a></div>
+        <div class="shop-products">
+          <a href="loja.html"><span class="product-picture"><img src="pacote.png" alt="Pacote de figurinhas"></span><strong>Pacote de Figurinhas</strong></a>
+          <a href="loja.html"><span class="product-picture"><img src="album.png" alt="Álbum oficial"></span><strong>Álbum Digital</strong></a>
+          <a href="loja.html"><span class="product-picture product-chibi"><img src="hinata_baby.jpg" alt="Chibi colecionável"></span><strong>Chibi Colecionável</strong></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-closing"><span class="closing-trophy"><i data-lucide="trophy"></i></span><p>COMPLETE ÁLBUNS, CONQUISTE CADA FIGURINHA E VIVA SUA PAIXÃO POR HAIKYUU!!</p><span class="closing-ball"><i data-lucide="volleyball"></i></span></section>
+  </main>
+
+  <!-- Modal: enviar imagem -->
+  <div class="home-modal" id="image-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-card">
+      <button class="modal-close" type="button" aria-label="Fechar janela" data-close-modal><i data-lucide="x"></i></button>
+      <span class="modal-icon"><i data-lucide="image-plus"></i></span>
+      <p class="home-eyebrow">CADASTRO DE FIGURINHA</p><h2 id="image-modal-title">ENVIAR IMAGEM</h2>
+      <p class="modal-description">Escolha uma foto da figurinha para adicioná-la à sua coleção.</p>
+      <label class="upload-dropzone" for="sticker-image"><i data-lucide="cloud-upload"></i><strong>Escolher imagem</strong><span>JPG, PNG ou WEBP</span><input id="sticker-image" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      <div class="image-preview" id="image-preview" hidden><img id="image-preview-img" alt="Prévia da figurinha selecionada"><span id="image-file-name"></span></div>
+      <button class="modal-submit" id="image-submit" type="button" disabled>CONTINUAR <i data-lucide="arrow-right"></i></button>
+      <p class="modal-feedback" id="image-feedback" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <!-- Modal: inserir código -->
+  <div class="home-modal" id="code-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="code-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-card">
+      <button class="modal-close" type="button" aria-label="Fechar janela" data-close-modal><i data-lucide="x"></i></button>
+      <span class="modal-icon"><i data-lucide="keyboard"></i></span>
+      <p class="home-eyebrow">CADASTRO DE FIGURINHA</p><h2 id="code-modal-title">INSERIR CÓDIGO</h2>
+      <p class="modal-description">Digite o código que está impresso na sua figurinha.</p>
+      <form id="sticker-code-form">
+        <label class="code-label" for="sticker-code">CÓDIGO DA FIGURINHA</label>
+        <input id="sticker-code" name="code" type="text" placeholder="Ex.: HK-001-KR" autocomplete="off" maxlength="24" required>
+        <button class="modal-submit" type="submit">VALIDAR CÓDIGO <i data-lucide="arrow-right"></i></button>
+      </form>
+      <p class="modal-feedback" id="code-feedback" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <!-- Menu lateral compartilhado -->
+  <label for="menu-toggle" class="menu-overlay" aria-label="Fechar menu"></label>
+  <aside class="side-menu" aria-label="Menu lateral">
+    <div class="menu-heading">MENU</div>
+    <nav>
+      <a class="menu-current" href="inicial.html"><i data-lucide="house"></i><span>INÍCIO</span></a>
+      <a href="colecao.html"><i data-lucide="layers"></i><span>COLEÇÃO</span></a>
+      <a href="favoritos.html"><i data-lucide="heart"></i><span>FAVORITOS</span></a>
+      <a href="loja.html"><i data-lucide="shopping-bag"></i><span>LOJA</span></a>
+      <a href="carrinho.html"><i data-lucide="shopping-cart"></i><span>CARRINHO</span></a>
+      <a href="PerfilUsuario.html"><i data-lucide="user-round"></i><span>MEU PERFIL</span></a>
+      <a href="Configuracoes.html"><i data-lucide="settings"></i><span>CONFIGURAÇÕES</span></a>
+      <a href="sobre.html"><i data-lucide="info"></i><span>SOBRE O PROJETO</span></a>
+    </nav>
+    <label for="menu-toggle" class="close-menu"><span>FECHAR MENU</span><i data-lucide="x"></i></label>
+  </aside>
+
+  <!-- Rodapé igual ao das páginas existentes -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h2>CONTATO E REDES</h2>
+       <div class="footer-socials" aria-label="Contato e redes sociais">
+        <a href="https://www.instagram.com/haikyuustickers?evlk=cmljbDZlbnpwd3Jkn" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:contato@example.com" aria-label="E-mail" title="E-mail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.5 2.1 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.6.5-1-.1-2.4-.8-3.7-1.9-1.1-1-1.9-2.3-2.1-3.3-.1-.8.1-1.6.5-2.2Z" fill="currentColor"/></svg>
+        </a>
+        <a class="footer-github-link" href="https://github.com/mayvieiradev" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Mayara Vieira" title="GitHub de Mayara"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Mayara Vieira</span></a><a class="footer-github-link" href="https://github.com/iszastar" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Isabela Borges" title="GitHub de Isabela"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Isabela Borges</span></a>
+      </div>
+      <p class="copyright">© 2026 <strong>MAYBEL TECHNOLOGY</strong> · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script><script src="catalogo.js"></script><script src="extras.js"></script>
+  <script src="script.js"></script>
+<script src="idioma-global.js"></script>
+</body>
+</html>
