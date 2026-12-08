@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Loja Haikyuu Stickers: pacotes de figurinhas, álbuns e colecionáveis.">
+  <title>Loja | HAIKYUU STICKERS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <header class="topbar">
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="brand-mark" href="inicial.html" aria-label="Haikyuu Stickers — Início"><img src="logo-haikyuustickers.png" alt="Logo Haikyuu Stickers"></a>
+      <a class="nav-button" href="inicial.html"><i data-lucide="house"></i><span>Início</span></a>
+      <a class="nav-button" href="colecao.html"><i data-lucide="layers"></i><span>Coleção</span></a>
+      <a class="nav-button" href="favoritos.html"><i data-lucide="heart"></i><span>Favoritos</span></a>
+      <a class="nav-button active" href="loja.html"><i data-lucide="shopping-bag"></i><span>Loja</span></a>
+      <a class="nav-button" href="carrinho.html"><i data-lucide="shopping-cart"></i><span>Carrinho</span></a>
+      
+    
+    
+    </nav>
+    <div class="header-right">
+      <div class="quick-tools" aria-label="Personalização e acessibilidade">
+        <button class="tool-button" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema"><i data-lucide="moon"></i></button>
+        <button class="tool-button" id="font-decrease" type="button" aria-label="Diminuir texto" title="Diminuir texto">A−</button>
+        <button class="tool-button" id="font-increase" type="button" aria-label="Aumentar texto" title="Aumentar texto">A+</button>
+        <button class="tool-button" id="contrast-toggle" type="button" aria-label="Ativar alto contraste" title="Alto contraste"><i data-lucide="contrast"></i></button>
+      </div>
+      <a class="profile-button" href="PerfilUsuario.html" aria-label="Abrir meu perfil">
+        <span class="profile-image image-placeholder avatar"><img src="iconperfilLEVI.jpe" alt="Foto do perfil"></span>
+      </a>
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">☰</label>
+    </div>
+  </header>
+
+  <main class="store-page">
+    <div class="store-title-block">
+      <p class="store-kicker">HAIKYUU STICKERS · LOJA OFICIAL</p>
+      <h1>LOJINHA HAIKYUU</h1>
+      <p>Encontre novos itens para completar sua coleção!</p>
+    </div>
+
+    <form class="store-search" id="store-search-form" role="search">
+      <i data-lucide="search"></i>
+      <input type="search" id="store-search" placeholder="Buscar na lojinha..." aria-label="Buscar produtos">
+      <button type="submit" aria-label="Buscar"><i data-lucide="arrow-right"></i></button>
+      <button type="button" class="store-filter-button" id="store-filter-toggle" aria-label="Mostrar filtros"><i data-lucide="sliders-horizontal"></i></button>
+    </form>
+    <div class="store-admin-actions" aria-label="Gerenciar produtos da loja">
+      <button type="button" class="store-admin-button add-product-trigger" id="open-add-product"><i data-lucide="plus"></i> ADICIONAR PRODUTO</button>
+      <button type="button" class="store-admin-button edit-product-trigger" id="open-edit-product"><i data-lucide="pencil"></i> EDITAR PRODUTO</button>
+    </div>
+
+    <section class="store-promo reveal-on-scroll" aria-label="Ofertas do dia">
+      <div class="promo-copy">
+        <span class="promo-eyebrow"><i data-lucide="flame"></i> OFERTAS DO DIA!</span>
+        <h2>Seu próximo item favorito está aqui.</h2>
+        <p>Produtos especiais para deixar sua coleção ainda mais completa.</p>
+        <a href="#recomendados" class="store-promo-link">VER PRODUTOS <i data-lucide="arrow-down"></i></a>
+      </div>
+      <div class="promo-product">
+        <span class="promo-discount">DESTAQUE</span>
+        <div class="store-product-image"><span class="product-tag">FAVORITO</span><img class="promo-product-img" src="caneca.jpeg" alt="Caneca colecionável Haikyuu"></div>
+        <div>
+          <strong>Caneca Haikyuu</strong>
+          <span class="promo-price">R$ 39,99</span>
+          <small>Um presente para fãs de Karasuno</small>
+        </div>
+      </div>
+      <span class="promo-ball" aria-hidden="true"><i data-lucide="volleyball"></i></span>
+    </section>
+
+    <nav class="store-categories" aria-label="Categorias da loja">
+      <button class="category-chip active" type="button" data-category="todos"><span><i data-lucide="grid-2x2"></i></span>TODOS</button>
+      <button class="category-chip" type="button" data-category="cupons"><span><i data-lucide="ticket-percent"></i></span>CUPONS</button>
+      <button class="category-chip" type="button" data-category="figurinhas"><span><i data-lucide="layers"></i></span>FIGURINHAS</button>
+      <button class="category-chip" type="button" data-category="acessorios"><span><i data-lucide="key-round"></i></span>ACESSÓRIOS</button>
+      <button class="category-chip" type="button" data-category="camisas"><span><i data-lucide="shirt"></i></span>CAMISAS</button>
+      <button class="category-chip" type="button" data-category="albuns"><span><i data-lucide="book-open"></i></span>ÁLBUNS FÍSICOS</button>
+      <button class="category-chip" type="button" data-category="canecas"><span><i data-lucide="coffee"></i></span>COPOS E CANECAS</button>
+      <button class="category-chip" type="button" data-category="brinquedos"><span><i data-lucide="toy-brick"></i></span>BRINQUEDOS</button>
+      <button class="category-chip" type="button" data-category="outros"><span><i data-lucide="ellipsis"></i></span>OUTROS</button>
+    </nav>
+
+    <section class="store-section reveal-on-scroll" id="recomendados">
+      <div class="store-section-heading">
+        <div>
+          <p class="store-kicker">ESCOLHAS DA COMUNIDADE</p>
+          <h2><i data-lucide="flame"></i> RECOMENDADOS PARA VOCÊ</h2>
+          <p>Itens selecionados para quem vive o universo de Haikyuu!!</p>
+        </div>
+        <label class="sort-control">ORDENAR POR
+          <select id="store-sort" aria-label="Ordenar produtos">
+            <option value="featured">Destaque</option>
+            <option value="low">Menor preço</option>
+            <option value="high">Maior preço</option>
+            <option value="name">Nome</option>
+          </select>
+        </label>
+      </div>
+      <div class="store-filter-panel" id="store-filter-panel" hidden>
+        <span>Filtre por categoria usando os atalhos acima ou pesquise pelo nome do produto.</span>
+        <button type="button" id="clear-store-filters">Limpar filtros</button>
+      </div>
+      <div class="store-products-grid" id="store-products">
+        <article class="store-product-card" data-product-id="pack-karasuno" data-category="figurinhas" data-name="Pacote de figurinhas Karasuno" data-price="5.99">
+          <div class="store-product-image"><span class="product-tag">MAIS VENDIDO</span><img src="pacote.png" alt="Pacote de figurinhas de Haikyuu"></div>
+          <div class="store-product-info"><div class="product-rating"><span>★★★★★</span> 4,9</div><h3>Pacote de Figurinhas Karasuno</h3><p>Novas figurinhas para completar seu álbum.</p><div class="product-buy-row"><strong>R$ 5,99</strong><button type="button" class="add-cart-button" data-add-cart><i data-lucide="shopping-cart"></i> COMPRAR</button></div></div>
+        </article>
+        <article class="store-product-card" data-product-id="album-karasuno" data-category="albuns" data-name="Álbum de Figurinhas Karasuno" data-price="79.99">
+          <div class="store-product-image"><span class="product-tag product-tag-new">COLEÇÃO</span><img src="album.png" alt="Álbum de figurinhas de Haikyuu"></div>
+          <div class="store-product-info"><div class="product-rating"><span>★★★★★</span> 4,9</div><h3>Álbum de Figurinhas — Karasuno</h3><p>Guarde e organize suas figurinhas favoritas.</p><div class="product-buy-row"><strong>R$ 79,99</strong><button type="button" class="add-cart-button" data-add-cart><i data-lucide="shopping-cart"></i> COMPRAR</button></div></div>
+        </article>
+        <article class="store-product-card" data-product-id="keychains-haikyuu" data-category="acessorios" data-name="Chaveiros Variados Haikyuu" data-price="19.99">
+          <div class="store-product-image"><span class="product-tag">FAVORITO</span><img class="product-chibi-img" src="chaveiro.jpeg" alt="Chaveiro colecionável inspirado em Kageyama"></div>
+          <div class="store-product-info"><div class="product-rating"><span>★★★★★</span> 4,9</div><h3>Chaveiros Variados Haikyuu</h3><p>Leve seu personagem favorito com você.</p><div class="product-buy-row"><strong>R$ 19,99</strong><button type="button" class="add-cart-button" data-add-cart><i data-lucide="shopping-cart"></i> COMPRAR</button></div></div>
+        </article>
+        <article class="store-product-card" data-product-id="mug-haikyuu" data-category="canecas" data-name="Caneca Haikyuu" data-price="39.99">
+          <div class="store-product-image"><span class="product-tag">OFERTA</span><img class="product-chibi-img" src="caneca.jpeg" alt="Chaveiro colecionável inspirado em Kageyama"></div>
+          <div class="store-product-info"><div class="product-rating"><span>★★★★★</span> 4,9</div><h3>Caneca Haikyuu</h3><p>Para se refrescaar nos seus treinos.</p><div class="product-buy-row"><strong>R$ 39,99</strong><button type="button" class="add-cart-button" data-add-cart><i data-lucide="shopping-cart"></i> COMPRAR</button></div></div>
+        </article>
+      </div>
+      <p class="store-empty" id="store-empty" hidden>Nenhum produto encontrado. Tente outra busca ou categoria.</p>
+    </section>
+
+    <section class="store-benefits reveal-on-scroll">
+      <article><i data-lucide="package-check"></i><div><strong>Compra simples</strong><span>Adicione seus itens ao carrinho.</span></div></article>
+      <article><i data-lucide="heart-handshake"></i><div><strong>Feito para fãs</strong><span>Produtos para celebrar Haikyuu!!</span></div></article>
+      <article><i data-lucide="gift"></i><div><strong>Monte seu kit</strong><span>Combine itens e complete sua coleção.</span></div></article>
+    </section>
+    <div class="store-bottom-cta"><span><i data-lucide="volleyball"></i></span><p>SEU PRÓXIMO ITEM DE COLEÇÃO ESTÁ TE ESPERANDO!</p><a href="carrinho.html">VER CARRINHO <i data-lucide="arrow-right"></i></a></div>
+  </main>
+
+  <label for="menu-toggle" class="menu-overlay" aria-label="Fechar menu"></label>
+  <aside class="side-menu" aria-label="Menu lateral">
+    <div class="menu-heading">MENU</div>
+    <nav>
+      <a href="inicial.html"><i data-lucide="house"></i><span>INÍCIO</span></a>
+      <a href="colecao.html"><i data-lucide="layers"></i><span>COLEÇÃO</span></a>
+      <a href="favoritos.html"><i data-lucide="heart"></i><span>FAVORITOS</span></a>
+      <a class="menu-current" href="loja.html"><i data-lucide="shopping-bag"></i><span>LOJA</span></a>
+      <a href="carrinho.html"><i data-lucide="shopping-cart"></i><span>CARRINHO</span></a>
+      <a href="PerfilUsuario.html"><i data-lucide="user-round"></i><span>MEU PERFIL</span></a>
+      <a href="Configuracoes.html"><i data-lucide="settings"></i><span>CONFIGURAÇÕES</span></a>
+      <a href="sobre.html"><i data-lucide="info"></i><span>SOBRE O PROJETO</span></a>
+    </nav>
+    <label for="menu-toggle" class="close-menu"><span>FECHAR MENU</span><i data-lucide="x"></i></label>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h2>CONTATO E REDES</h2>
+      <div class="footer-socials" aria-label="Contato e redes sociais">
+        <a href="https://www.instagram.com/haikyuustickers?evlk=cmljbDZlbnpwd3Jkn" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:contato@example.com" aria-label="E-mail" title="E-mail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.5 2.1 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.6.5-1-.1-2.4-.8-3.7-1.9-1.1-1-1.9-2.3-2.1-3.3-.1-.8.1-1.6.5-2.2Z" fill="currentColor"/></svg>
+        </a>
+        <a class="footer-github-link" href="https://github.com/mayvieiradev" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Mayara Vieira" title="GitHub de Mayara"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Mayara Vieira</span></a><a class="footer-github-link" href="https://github.com/iszastar" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Isabela Borges" title="GitHub de Isabela"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Isabela Borges</span></a>
+      </div>
+      <p class="copyright">© 2026 <strong>MAYBEL TECHNOLOGY</strong> · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="store-modal" id="product-modal" aria-hidden="true">
+    <div class="store-modal-backdrop" data-close-product-modal></div>
+    <section class="store-modal-card" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+      <button type="button" class="store-modal-close" data-close-product-modal aria-label="Fechar"><i data-lucide="x"></i></button>
+      <p class="store-kicker">GERENCIAMENTO DA LOJA</p>
+      <h2 id="product-modal-title">ADICIONAR PRODUTO</h2>
+      <p class="store-modal-intro">Preencha os dados e escolha uma imagem para o produto.</p>
+      <form id="product-form">
+        <label class="store-form-field" id="edit-product-picker-wrap" hidden>Escolha o produto para editar
+          <select id="edit-product-picker"></select>
+        </label>
+        <input type="hidden" id="product-id">
+        <label class="store-form-field">Nome do produto
+          <input type="text" id="product-name" maxlength="90" placeholder="Ex.: Camiseta Karasuno" required>
+        </label>
+        <div class="store-form-two-columns">
+          <label class="store-form-field">Preço (R$)
+            <input type="number" id="product-price" min="0.01" step="0.01" placeholder="39,90" required>
+          </label>
+          <label class="store-form-field">Categoria
+            <select id="product-category" required>
+              <option value="figurinhas">Figurinhas</option>
+              <option value="acessorios">Acessórios</option>
+              <option value="camisas">Camisas</option>
+              <option value="albuns">Álbuns físicos</option>
+              <option value="canecas">Copos e canecas</option>
+              <option value="brinquedos">Brinquedos</option>
+              <option value="outros">Outros</option>
+              <option value="cupons">Cupons</option>
+            </select>
+          </label>
+        </div>
+        <label class="store-form-field">Descrição
+          <textarea id="product-description" rows="3" maxlength="220" placeholder="Conte um pouco sobre o produto..." required></textarea>
+        </label>
+        <label class="store-form-field">Caminho da imagem (src)
+          <input type="text" id="product-image-src" placeholder="Ex.: assets/images/camiseta.png ou URL da imagem">
+          <small>Use o caminho relativo do arquivo dentro do projeto, ou uma URL. Também pode selecionar uma imagem abaixo.</small>
+        </label>
+        <label class="store-form-field store-file-field">Enviar imagem do computador
+          <input type="file" id="product-image-file" accept="image/png,image/jpeg,image/webp,image/gif">
+        </label>
+        <div class="product-image-preview" id="product-image-preview">
+          <img id="product-preview-img" src="" alt="Prévia da imagem do produto" hidden>
+          <span id="product-preview-empty">A prévia da imagem aparecerá aqui</span>
+        </div>
+        <p class="store-form-feedback" id="product-form-feedback" role="status"></p>
+        <div class="store-modal-actions">
+          <button type="button" class="store-delete-button" id="delete-product" hidden><i data-lucide="trash-2"></i> EXCLUIR</button>
+          <span class="store-modal-actions-spacer"></span>
+          <button type="button" class="store-cancel-button" data-close-product-modal>CANCELAR</button>
+          <button type="submit" class="store-save-button" id="save-product"><i data-lucide="check"></i> SALVAR PRODUTO</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <div class="store-toast" id="store-toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/lucide@latest"></script><script src="extras.js"></script>
+  <script src="script.js"></script>
+<script src="idioma-global.js"></script>
+</body>
+</html>

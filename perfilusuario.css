@@ -1,0 +1,124 @@
+/* Estilos exclusivos da página PerfilUsuario.html */
+.user-profile-page { --profile-orange:#ff7900; --profile-deep:#e96300; --profile-peach:#ffe5cf; --profile-line:#e9e6e3; background:#fffaf6; }
+.user-profile-page .topbar { box-shadow:0 3px 18px rgba(61,35,15,.06); }
+.user-profile-page .is-current-profile { outline:2px solid rgba(255,121,0,.55); outline-offset:3px; border-radius:50%; }
+.user-profile-main { width:min(1440px,94%); margin:24px auto 0; }
+.profile-banner { min-height:240px; position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center; gap:38px; padding:28px clamp(24px,4vw,62px); border-radius:26px; color:#fff; background:linear-gradient(112deg,#ff9a36 0%,#ff7900 42%,#f36b00 100%); box-shadow:0 12px 30px rgba(220,102,0,.14); }
+.profile-banner::before { content:""; position:absolute; z-index:-1; inset:0; opacity:.34; background:repeating-linear-gradient(135deg,transparent 0 90px,rgba(255,255,255,.14) 91px 155px,transparent 156px 240px); }
+.banner-glow { position:absolute; z-index:-1; width:390px; height:390px; right:19%; top:-240px; border-radius:50%; background:rgba(255,218,176,.32); box-shadow:0 0 0 38px rgba(255,255,255,.05),0 0 0 85px rgba(255,255,255,.04); }
+.banner-pattern { position:absolute; z-index:-1; width:210px; height:125px; border-radius:50%; opacity:.18; background-image:radial-gradient(rgba(255,255,255,.95) 2px,transparent 2.5px); background-size:13px 13px; transform:rotate(-16deg); }
+.pattern-one { right:27%; top:4px; }.pattern-two { left:35%; bottom:-78px; width:300px; }
+.banner-ball { position:absolute; z-index:-1; width:150px; height:150px; fill:none; stroke:rgba(255,255,255,.76); stroke-width:3; }
+.ball-left { left:-18px; top:-28px; transform:rotate(-20deg); }.ball-right { right:-14px; bottom:-34px; transform:rotate(28deg); }
+.banner-star { position:absolute; color:#fff4e8; text-shadow:0 2px 8px rgba(130,54,0,.18); }.star-a { right:22%; top:23px; font-size:34px; }.star-b { right:7%; top:25px; font-size:43px; }.star-c { left:2%; bottom:24px; font-size:27px; }
+.profile-avatar-wrap { flex:0 0 auto; width:176px; height:176px; position:relative; padding:8px; border:4px solid #fff; border-radius:50%; background:rgba(255,255,255,.18); box-shadow:0 0 0 5px rgba(255,255,255,.25),0 9px 25px rgba(112,44,0,.15); }
+.profile-avatar { display:block; width:100%; height:100%; object-fit:cover; border-radius:50%; background:#fff; }
+.avatar-edit { position:absolute; right:3px; bottom:5px; width:42px; height:42px; display:grid; place-items:center; color:#fff; background:#24211f; border:3px solid #ff8b27; border-radius:50%; }
+.avatar-edit svg { width:18px; }
+.profile-banner-copy { min-width:0; flex:1; position:relative; z-index:1; }
+.profile-kicker { margin:0 0 5px; font:700 11px Montserrat,sans-serif; letter-spacing:2px; opacity:.83; }
+.profile-banner h1 { margin:0; font:800 clamp(31px,4vw,44px) Montserrat,sans-serif; letter-spacing:-1.4px; }.crown-mark { display:inline-block; margin-left:7px; font-size:.7em; font-weight:500; }
+.profile-subtitle { margin:5px 0 18px; font:500 16px Montserrat,sans-serif; }.profile-subtitle span { margin-left:5px; font-size:20px; }
+.banner-counts { display:flex; align-items:center; gap:0; }.banner-counts div { min-width:100px; display:flex; flex-direction:column; gap:1px; padding:0 24px; border-right:1px solid rgba(255,255,255,.55); }.banner-counts div:first-child { padding-left:0; }.banner-counts div:last-child { border:0; }.banner-counts strong { font:800 27px Montserrat,sans-serif; }.banner-counts span { font:500 14px Montserrat,sans-serif; }
+.edit-profile-button { flex:0 0 auto; display:inline-flex; align-items:center; gap:10px; padding:14px 22px; color:#24211f; background:#fff3e7; border:2px solid #fff; border-radius:30px; box-shadow:0 0 0 2px rgba(255,255,255,.45); font:700 14px Montserrat,sans-serif; transition:transform .22s,box-shadow .22s,background .22s; }.edit-profile-button svg { width:17px; }.edit-profile-button:hover { transform:translateY(-3px); background:#fff; box-shadow:0 8px 20px rgba(120,48,0,.18); }
+.profile-dashboard { display:grid; grid-template-columns:280px minmax(0,1fr); gap:22px; margin-top:18px; align-items:stretch; }
+.profile-sidebar,.profile-content { min-width:0; background:#fff; border:1px solid var(--profile-line); border-radius:24px; box-shadow:0 5px 22px rgba(55,38,25,.035); }
+.profile-sidebar { padding:20px 14px; display:flex; flex-direction:column; gap:20px; }.profile-sidebar nav { display:flex; flex-direction:column; gap:5px; }.profile-sidebar nav a { display:flex; align-items:center; gap:14px; padding:14px 16px; border-radius:16px; color:#4c4a48; font:600 15px Montserrat,sans-serif; transition:background .2s,color .2s,transform .2s; }.profile-sidebar nav a svg { width:21px; height:21px; }.profile-sidebar nav a:hover { background:#fff3e8; color:#e96b00; transform:translateX(3px); }.profile-sidebar nav a.selected { color:#e96b00; background:#ffead8; }.sidebar-divider { height:1px; margin:8px 12px; background:#eee9e5; }
+.sidebar-note { min-height:165px; margin-top:auto; position:relative; overflow:hidden; padding:22px 20px; border-radius:20px; background:linear-gradient(135deg,#fff1e4,#ffdfc3); color:#211c18; }.sidebar-note p { position:relative; z-index:1; max-width:180px; margin:7px 0 0 34px; font:600 16px/1.45 Montserrat,sans-serif; }.note-star { position:absolute; top:18px; left:17px; color:#f47a0a; font-size:28px; }.note-heart { position:absolute; right:18px; bottom:13px; font-size:38px; font-weight:700; transform:rotate(-12deg); }.note-ball { position:absolute; left:-15px; bottom:-48px; color:rgba(245,117,0,.8); font-size:105px; }
+.profile-content { padding:22px 24px 24px; }.profile-content h2 { display:flex; align-items:center; gap:10px; margin:0 0 18px; color:#171513; font:750 20px Montserrat,sans-serif; letter-spacing:-.5px; }.profile-content h2>svg,.collection-heading h2>svg { color:#f47708; fill:#f47708; stroke:#f47708; width:23px; height:23px; }
+.personal-layout { display:grid; grid-template-columns:235px minmax(0,1fr); gap:28px; align-items:center; }.profile-polaroid { width:190px; height:166px; position:relative; margin:0 auto; padding:12px; transform:rotate(-6deg); background:#fff; border:1px solid #e5dfd9; box-shadow:0 4px 12px rgba(30,20,10,.12); }.polaroid-checker { width:100%; height:100%; display:grid; place-items:center; background-color:#fff0e2; background-image:linear-gradient(45deg,rgba(255,255,255,.45) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.45) 75%),linear-gradient(45deg,rgba(255,255,255,.45) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.45) 75%); background-size:20px 20px; background-position:0 0,10px 10px; }.polaroid-crown { color:#ed7400; font-size:74px; line-height:1; text-shadow:1px 2px #fff,2px 3px #a64c00; }.polaroid-rays { position:absolute; right:13px; top:45px; color:#171513; font-size:34px; transform:rotate(80deg); }.polaroid-clip { position:absolute; top:-8px; left:4px; width:17px; height:49px; border:3px solid #77716b; border-radius:12px; transform:rotate(-8deg); }
+.personal-data { display:grid; gap:8px; margin:0; }.personal-data div { min-height:54px; display:grid; grid-template-columns:minmax(145px,220px) minmax(0,1fr); align-items:center; overflow:hidden; border:1px solid #e9e7e5; border-radius:13px; background:#fff; }.personal-data dt { align-self:stretch; display:flex; align-items:center; padding:0 16px; background:#f6f4f2; color:#55514e; font:500 14px Montserrat,sans-serif; }.personal-data dd { margin:0; padding:0 18px; overflow-wrap:anywhere; color:#171513; font:650 15px Montserrat,sans-serif; }
+.stats-section { margin-top:32px; }.stats-section h2 { margin-bottom:14px; }.stats-section h2>svg { color:#f47708; stroke:#f47708; }.stats-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:13px; }.stat-card { min-height:92px; display:flex; align-items:center; gap:13px; padding:15px; border:1px solid #e8e5e2; border-radius:20px; background:#f8f7f6; }.stat-card>svg { flex:0 0 auto; width:39px; height:39px; color:#f47708; stroke-width:2.1; }.stat-card:nth-child(3)>svg { fill:#ff7900; }.stat-card div { display:flex; flex-direction:column; gap:2px; min-width:0; }.stat-card strong { color:#171513; font:800 25px Montserrat,sans-serif; }.stat-card span { color:#4e4945; font:500 12px Montserrat,sans-serif; }.stat-highlight { border-color:#ffdbbd; background:#ffe4ca; }.stat-highlight>svg { color:#1d1916; transform:rotate(-8deg); }
+.collection-section { margin-top:30px; }.collection-heading { display:flex; align-items:center; justify-content:space-between; gap:15px; margin-bottom:14px; }.collection-heading h2 { margin:0; }.collection-heading a { display:inline-flex; align-items:center; gap:5px; color:#e96b00; text-decoration:underline; font:700 13px Montserrat,sans-serif; }.collection-heading a svg { width:16px; }.collection-cards { display:flex; align-items:flex-start; flex-wrap:wrap; gap:15px; }.owned-card { width:128px; display:flex; flex-direction:column; gap:7px; padding:6px; border:1px solid #eee8e2; border-radius:17px; background:#fff; box-shadow:0 3px 10px rgba(30,20,10,.06); transition:transform .22s,box-shadow .22s; }.owned-card:hover { transform:translateY(-5px); box-shadow:0 9px 18px rgba(30,20,10,.12); }.owned-card img { width:100%; aspect-ratio:2/3; object-fit:cover; border-radius:12px; }.owned-card span { padding:0 3px 4px; color:#39332f; font:600 11px Montserrat,sans-serif; text-align:center; }.add-card { width:128px; min-height:195px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:8px; color:#aaa; border:2px dashed #dedbd8; border-radius:17px; background:#fcfbfa; transition:border-color .2s,color .2s,background .2s; }.add-card svg { width:35px; height:35px; }.add-card span { font:600 11px Montserrat,sans-serif; }.add-card:hover { color:#ed7400; border-color:#ffb16d; background:#fff8f1; }
+.profile-footer { margin-top:36px; }.footer-brand-logo { display:block; width:min(210px,55vw); max-height:85px; object-fit:contain; margin:0 auto 16px; filter:drop-shadow(0 2px 6px rgba(80,30,0,.12)); }.profile-footer .footer-socials a { color:#fff; }
+/* Entrada: bola cresce, abre em partículas e desaparece sem bloquear a página. */
+.volley-burst { position:fixed; z-index:30; inset:0; display:grid; place-items:center; pointer-events:none; background:rgba(255,246,237,.13); animation:burst-overlay-out .95s ease 0s forwards; }.burst-ball { width:96px; height:96px; display:grid; place-items:center; border:5px solid #fff; border-radius:50%; background:#ff8a1d; box-shadow:0 0 0 9px rgba(255,126,20,.2),0 12px 35px rgba(140,60,0,.2); animation:volley-pop .9s cubic-bezier(.15,.8,.25,1) forwards; }.burst-ball svg { width:85%; height:85%; fill:none; stroke:#fff; stroke-width:3.3; stroke-linecap:round; }.burst-particle { position:absolute; left:50%; top:50%; color:#f47708; font-style:normal; font-size:34px; opacity:0; animation:particle-pop .75s ease-out .12s forwards; }.p1{--x:-145px;--y:-105px}.p2{--x:140px;--y:-120px}.p3{--x:175px;--y:55px}.p4{--x:-165px;--y:85px}.p5{--x:35px;--y:165px}.p6{--x:-35px;--y:-175px}
+@keyframes volley-pop { 0%{transform:scale(.05) rotate(-90deg);opacity:0} 35%{transform:scale(1.25) rotate(20deg);opacity:1} 65%{transform:scale(1.05) rotate(0);opacity:1} 100%{transform:scale(2.2) rotate(35deg);opacity:0} }
+@keyframes particle-pop { 0%{transform:translate(0,0) scale(.2) rotate(0);opacity:0} 25%{opacity:1} 100%{transform:translate(var(--x),var(--y)) scale(1.1) rotate(130deg);opacity:0} }
+@keyframes burst-overlay-out { 0%,70%{opacity:1} 100%{opacity:0;visibility:hidden} }
+@media (max-width:1050px) { .profile-dashboard{grid-template-columns:230px minmax(0,1fr)}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.profile-banner{gap:24px}.profile-avatar-wrap{width:145px;height:145px}.edit-profile-button{padding:12px 16px} }
+@media (max-width:760px) { .user-profile-main{width:94%;margin-top:14px}.profile-banner{min-height:unset;flex-wrap:wrap;gap:16px;padding:24px 20px;border-radius:20px}.profile-avatar-wrap{width:105px;height:105px;border-width:3px}.avatar-edit{width:32px;height:32px}.profile-banner-copy{flex:1 1 170px}.profile-banner h1{font-size:30px}.profile-kicker{font-size:9px}.profile-subtitle{font-size:12px;margin-bottom:12px}.banner-counts div{min-width:70px;padding:0 12px}.banner-counts strong{font-size:21px}.banner-counts span{font-size:11px}.edit-profile-button{margin-left:auto;padding:10px 16px;font-size:12px}.profile-dashboard{grid-template-columns:1fr;gap:13px}.profile-sidebar{padding:10px;}.profile-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}.profile-sidebar nav a{padding:11px 10px;font-size:12px;gap:8px}.sidebar-note{display:none}.profile-content{padding:19px 15px}.personal-layout{grid-template-columns:1fr;gap:18px}.profile-polaroid{width:150px;height:132px}.polaroid-crown{font-size:58px}.personal-data div{grid-template-columns:42% 58%;min-height:49px}.personal-data dt,.personal-data dd{padding:0 10px;font-size:12px}.stats-grid{gap:8px}.stat-card{min-height:78px;padding:10px;gap:8px;border-radius:15px}.stat-card>svg{width:28px;height:28px}.stat-card strong{font-size:21px}.stat-card span{font-size:10px}.collection-heading h2{font-size:17px}.collection-heading a{font-size:11px}.owned-card,.add-card{width:112px}.add-card{min-height:172px}.profile-footer{margin-top:24px} }
+@media (max-width:420px) { .banner-counts div{min-width:61px;padding:0 8px}.profile-avatar-wrap{width:88px;height:88px}.profile-banner h1{font-size:26px}.edit-profile-button{margin:0 auto}.profile-content h2{font-size:17px}.stat-card{flex-direction:column;align-items:flex-start}.stat-card div{gap:0}.stat-card span{font-size:9px}.owned-card,.add-card{width:calc(50% - 8px);max-width:130px} }
+@media (prefers-reduced-motion:reduce) { .volley-burst{display:none}.profile-sidebar nav a,.edit-profile-button,.owned-card,.add-card{transition:none} }
+.profile-editor-backdrop { position:fixed; z-index:25; inset:0; display:grid; place-items:center; padding:20px; background:rgba(25,18,12,.52); opacity:0; visibility:hidden; transition:opacity .22s,visibility .22s; }
+.profile-editor-backdrop.is-open { opacity:1; visibility:visible; }
+.profile-editor { width:min(440px,100%); position:relative; display:grid; gap:14px; padding:28px; border:1px solid #f1dfd0; border-radius:22px; background:#fff; box-shadow:0 20px 60px rgba(0,0,0,.2); }
+.profile-editor h2 { margin:0 0 4px; color:#211c18; font:800 23px Montserrat,sans-serif; }
+.profile-editor label { display:grid; gap:6px; color:#514943; font:600 12px Montserrat,sans-serif; }
+.profile-editor input { width:100%; padding:12px 13px; border:1px solid #e7ddd5; border-radius:11px; color:#211c18; background:#fffdfa; font:500 14px Montserrat,sans-serif; }
+.profile-editor input:focus { outline:2px solid #ffb36f; border-color:#f47708; }
+.editor-close { position:absolute; top:10px; right:14px; border:0; background:none; color:#766c64; font-size:28px; cursor:pointer; }
+.editor-actions { display:flex; justify-content:flex-end; gap:9px; margin-top:5px; }
+.editor-actions button { padding:11px 15px; border:0; border-radius:10px; font:700 12px Montserrat,sans-serif; cursor:pointer; }
+.editor-cancel { color:#554b43; background:#f2efec; }.editor-save { color:#fff; background:#f47708; }
+
+.profile-sidebar nav .profile-side-action { width:100%; display:flex; align-items:center; gap:14px; padding:14px 16px; border:0; border-radius:16px; color:#4c4a48; background:transparent; text-align:left; font:600 15px Montserrat,sans-serif; cursor:pointer; transition:background .2s,color .2s,transform .2s; }.profile-sidebar nav .profile-side-action svg { width:21px;height:21px; }.profile-sidebar nav .profile-side-action:hover { background:#fff3e8;color:#e96b00;transform:translateX(3px); }
+@media(max-width:760px){.profile-sidebar nav .profile-side-action{padding:11px 10px;font-size:12px;gap:8px}}
+
+
+/* Avatar interativo e imagem fixa do polaroid */
+.avatar-upload-trigger { position:absolute; inset:0; width:100%; height:100%; padding:0; border:0; border-radius:50%; background:transparent; cursor:pointer; }
+.avatar-upload-trigger:focus-visible { outline:4px solid #fff; outline-offset:5px; }
+.avatar-upload-trigger .profile-avatar { display:block; }
+.avatar-edit { pointer-events:none; }
+.polaroid-checker { overflow:hidden; }
+.polaroid-avatar { width:100%; height:100%; object-fit:cover; display:block; }
+.visually-hidden { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; white-space:nowrap!important; border:0!important; }
+.banner-ball { width:165px; height:165px; object-fit:contain; opacity:.9; }
+.ball-left { left:-24px; top:-30px; }
+.ball-right { right:-28px; bottom:-35px; transform:rotate(25deg); }
+.edit-profile-button { text-decoration:none; }
+.user-profile-page.dark-theme .profile-sidebar,
+.user-profile-page.dark-theme .profile-content,
+.user-profile-page.dark-theme .personal-data div { background:#242424; border-color:#484848; }
+.user-profile-page.dark-theme .profile-content h2,
+.user-profile-page.dark-theme .personal-data dd,
+.user-profile-page.dark-theme .stat-card strong,
+.user-profile-page.dark-theme .stat-card span,
+.user-profile-page.dark-theme .collection-heading h2 { color:#f7f3ef; }
+.user-profile-page.dark-theme .personal-data dt,
+.user-profile-page.dark-theme .stat-card { background:#303030; color:#eee; border-color:#505050; }
+.user-profile-page.dark-theme .profile-sidebar nav a { color:#eee; }
+.user-profile-page.dark-theme .profile-sidebar nav a.selected { color:#ffad68; background:#50331f; }
+.user-profile-page.dark-theme .sidebar-note { background:#3b2c21; color:#fff; }
+.user-profile-page.high-contrast .profile-sidebar,
+.user-profile-page.high-contrast .profile-content,
+.user-profile-page.high-contrast .personal-data div,
+.user-profile-page.high-contrast .stat-card { border:2px solid currentColor; }
+
+.profile-avatar-wrap { overflow:visible; }
+.polaroid-avatar { border-radius:2px; }
+.profile-banner, .profile-dashboard, .profile-footer { animation:profile-enter .55s ease both; }
+@keyframes profile-enter { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+
+/* Bio do perfil e bolas decorativas */
+.personal-data .profile-bio-row { grid-column:1/-1; }
+.personal-data .profile-bio-row dd { white-space:pre-wrap; line-height:1.55; }
+.profile-banner .banner-ball { z-index:0; pointer-events:none; }
+.profile-banner .profile-avatar-wrap,.profile-banner .profile-banner-copy,.profile-banner .edit-profile-button { position:relative; z-index:1; }
+@media(max-width:680px){.profile-banner .banner-ball{width:105px;height:105px;opacity:.72}.personal-data .profile-bio-row{grid-column:1}}
+
+/* Indicadores interativos e seus painéis de conteúdo. */
+.stat-card { width:100%; color:inherit; font:inherit; text-align:left; cursor:pointer; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.stat-card:hover,.stat-card:focus-visible,.stat-card[aria-expanded="true"] { transform:translateY(-3px); border-color:#f47708; box-shadow:0 8px 22px #f4770820; outline:none; }
+.stat-detail { margin-top:16px; padding:18px; border:1px solid #f1d3bc; border-radius:18px; background:#fffaf6; }
+.stat-detail[hidden] { display:none; }
+.stat-detail-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.stat-detail-heading h3 { margin:0; color:#29231e; font:800 18px Montserrat,sans-serif; }
+.stat-detail-heading button { width:34px; height:34px; border:0; border-radius:50%; background:#ffead9; color:#b94f00; font-size:25px; line-height:1; cursor:pointer; }
+.stat-detail-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(105px,1fr)); gap:12px; }
+.stat-detail-card { min-width:0; display:flex; flex-direction:column; gap:5px; padding:9px; border-radius:12px; background:#fff; text-decoration:none; color:#29231e; }
+.stat-detail-card img { width:100%; aspect-ratio:3/4; object-fit:contain; border-radius:8px; background:#f5eee8; }
+.stat-detail-card span { font-size:12px; font-weight:800; }
+.stat-detail-card small,.stat-album-list small,.stat-purchase-list small { color:#74685f; font-size:10px; }
+.stat-album-list,.stat-purchase-list { display:grid; gap:8px; }
+.stat-album-list a,.stat-purchase-list>div { display:flex; align-items:center; gap:12px; padding:12px; border:1px solid #eee2d8; border-radius:12px; background:#fff; color:#302820; text-decoration:none; }
+.stat-album-list a>svg:first-child { color:#f47708; }
+.stat-album-list a>svg:last-child { margin-left:auto; }
+.stat-album-list a span,.stat-purchase-list>div span { display:flex; flex-direction:column; gap:3px; }
+.stat-purchase-list>div { justify-content:space-between; }
+.stat-detail-note { margin:12px 0 0; color:#74685f; font-size:11px; }
+.user-profile-page.dark-theme .stat-detail { background:#292929; border-color:#555; }
+.user-profile-page.dark-theme .stat-detail-heading h3,.user-profile-page.dark-theme .stat-album-list a,.user-profile-page.dark-theme .stat-purchase-list>div { color:#f5f5f5; }
+.user-profile-page.dark-theme .stat-album-list a,.user-profile-page.dark-theme .stat-purchase-list>div,.user-profile-page.dark-theme .stat-detail-card { background:#333; border-color:#555; }
+@media(max-width:760px){.stat-detail{padding:13px}.stat-detail-grid{grid-template-columns:repeat(auto-fill,minmax(88px,1fr))}}

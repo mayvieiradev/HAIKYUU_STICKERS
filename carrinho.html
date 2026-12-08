@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seu carrinho de compras Haikyuu Stickers.">
+  <title>Carrinho | HAIKYUU STICKERS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <header class="topbar">
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="brand-mark" href="inicial.html" aria-label="Haikyuu Stickers — Início"><img src="logo-haikyuustickers.png" alt="Logo Haikyuu Stickers"></a>
+      <a class="nav-button" href="inicial.html"><i data-lucide="house"></i><span>Início</span></a>
+      <a class="nav-button" href="colecao.html"><i data-lucide="layers"></i><span>Coleção</span></a>
+      <a class="nav-button" href="favoritos.html"><i data-lucide="heart"></i><span>Favoritos</span></a>
+      <a class="nav-button" href="loja.html"><i data-lucide="shopping-bag"></i><span>Loja</span></a>
+      <a class="nav-button active" href="carrinho.html"><i data-lucide="shopping-cart"></i><span>Carrinho <span class="cart-count" data-cart-count>0</span></span></a>
+    </nav>
+    <div class="header-right">
+      <div class="quick-tools" aria-label="Personalização e acessibilidade">
+        <button class="tool-button" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema"><i data-lucide="moon"></i></button>
+        <button class="tool-button" id="font-decrease" type="button" aria-label="Diminuir texto" title="Diminuir texto">A−</button>
+        <button class="tool-button" id="font-increase" type="button" aria-label="Aumentar texto" title="Aumentar texto">A+</button>
+        <button class="tool-button" id="contrast-toggle" type="button" aria-label="Ativar alto contraste" title="Alto contraste"><i data-lucide="contrast"></i></button>
+      </div>
+      <a class="profile-button" href="PerfilUsuario.html" aria-label="Abrir meu perfil">
+        <span class="profile-image image-placeholder avatar"><img src="iconperfilLEVI.jpe" alt="Foto do perfil"></span>
+      </a>
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">☰</label>
+    </div>
+  </header>
+
+  <main class="store-page cart-page">
+    <div class="store-title-block">
+      <p class="store-kicker">HAIKYUU STICKERS · SUA SELEÇÃO</p>
+      <h1>MEU CARRINHO</h1>
+      <p>Revise seus itens antes de continuar.</p>
+    </div>
+    <div class="cart-layout">
+      <section class="cart-items-panel">
+        <div class="cart-panel-heading"><h2><i data-lucide="shopping-bag"></i> ITENS ADICIONADOS</h2><a href="loja.html">CONTINUAR COMPRANDO</a></div>
+        <div id="cart-items" class="cart-items"></div>
+        <div id="cart-empty" class="cart-empty" hidden><i data-lucide="shopping-basket"></i><h3>Seu carrinho está vazio</h3><p>Explore a loja e encontre seus próximos itens favoritos.</p><a class="store-primary-link" href="loja.html">IR PARA A LOJA <i data-lucide="arrow-right"></i></a></div>
+      </section>
+      <aside class="cart-summary">
+        <h2>RESUMO DO PEDIDO</h2>
+        <div><span>Subtotal</span><strong id="cart-subtotal">R$ 0,00</strong></div>
+        <div><span>Entrega</span><strong>A combinar</strong></div>
+        <hr>
+        <div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+        <p class="cart-note">Esta é uma demonstração de carrinho. O site ainda não processa pagamentos reais.</p>
+        <button class="cart-checkout-button" id="cart-checkout" type="button" disabled>FINALIZAR PEDIDO <i data-lucide="arrow-right"></i></button>
+        <button class="cart-clear-button" id="cart-clear" type="button">LIMPAR CARRINHO</button>
+      </aside>
+    </div>
+  </main>
+
+  <label for="menu-toggle" class="menu-overlay" aria-label="Fechar menu"></label>
+  <aside class="side-menu" aria-label="Menu lateral">
+    <div class="menu-heading">MENU</div>
+    <nav>
+      <a href="inicial.html"><i data-lucide="house"></i><span>INÍCIO</span></a>
+      <a href="colecao.html"><i data-lucide="layers"></i><span>COLEÇÃO</span></a>
+      <a href="favoritos.html"><i data-lucide="heart"></i><span>FAVORITOS</span></a>
+      <a href="loja.html"><i data-lucide="shopping-bag"></i><span>LOJA</span></a>
+      <a class="menu-current" href="carrinho.html"><i data-lucide="shopping-cart"></i><span>CARRINHO</span></a>
+      <a href="PerfilUsuario.html"><i data-lucide="user-round"></i><span>MEU PERFIL</span></a>
+      <a href="colecao.html"><i data-lucide="book-image"></i><span>MEUS ÁLBUNS</span></a>
+      <a href="Configuracoes.html"><i data-lucide="settings"></i><span>CONFIGURAÇÕES</span></a>
+      <a href="sobre.html"><i data-lucide="info"></i><span>SOBRE O PROJETO</span></a>
+    </nav>
+    <label for="menu-toggle" class="close-menu"><span>FECHAR MENU</span><i data-lucide="x"></i></label>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h2>CONTATO E REDES</h2>
+      <div class="footer-socials" aria-label="Contato e redes sociais">
+        <a href="https://www.instagram.com/haikyuustickers?evlk=cmljbDZlbnpwd3Jkn" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:contato@example.com" aria-label="E-mail" title="E-mail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.5 2.1 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.6.5-1-.1-2.4-.8-3.7-1.9-1.1-1-1.9-2.3-2.1-3.3-.1-.8.1-1.6.5-2.2Z" fill="currentColor"/></svg>
+        </a>
+        <a class="footer-github-link" href="https://github.com/mayvieiradev" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Mayara Vieira" title="GitHub de Mayara"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Mayara Vieira</span></a><a class="footer-github-link" href="https://github.com/iszastar" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Isabela Borges" title="GitHub de Isabela"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Isabela Borges</span></a>
+      </div>
+      <p class="copyright">© 2026 <strong>MAYBEL TECHNOLOGY</strong> · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="store-toast" id="store-toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/lucide@latest"></script><script src="extras.js"></script>
+  <script src="script.js"></script>
+<script src="idioma-global.js"></script>
+</body>
+</html>

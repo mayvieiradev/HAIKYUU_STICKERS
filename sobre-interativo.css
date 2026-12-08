@@ -1,0 +1,213 @@
+/* SOBRE NÓS INTERATIVO — cenário de armário e experiências */
+.about-interactive-page{padding:34px 22px 70px;background:radial-gradient(circle at 50% 8%,#fff4e8 0,#fffaf5 42%,#f5eee8 100%);min-height:70vh}
+.locker-intro{max-width:1180px;margin:0 auto;text-align:center}
+.locker-heading{max-width:760px;margin:0 auto 18px}
+.locker-eyebrow,.game-heading span,.console-screen-label{font:800 11px/1.3 "Montserrat",sans-serif;letter-spacing:2px;color:#e66d0b}
+.locker-heading h1{font:800 clamp(32px,5vw,58px)/1 "Oswald",sans-serif;color:#211b17;margin:12px 0}
+.locker-heading h1 em{font-style:normal;color:#f47708}
+.locker-heading p{font:500 14px/1.7 "Montserrat",sans-serif;color:#65564c;margin:0 auto 14px}
+.locker-instruction{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #f0d6c0;border-radius:999px;padding:9px 15px;color:#9b4c0b;font:700 11px "Montserrat",sans-serif;box-shadow:0 5px 16px #8b4c2020}
+.locker-instruction svg{width:15px;height:15px}
+.locker-scene{position:relative;width:min(100%,1100px);aspect-ratio:1672/941;margin:12px auto 0;border-radius:18px;overflow:hidden;background:#28292d;box-shadow:0 24px 55px #23180f35;border:7px solid #3d3937}
+.locker-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.locker-object{position:absolute;z-index:2;border:0;background:transparent;padding:0;cursor:pointer;filter:drop-shadow(0 10px 8px #0007);transition:transform .25s,filter .25s}
+.locker-object:hover,.locker-object:focus-visible{transform:translateY(-9px) scale(1.06);filter:drop-shadow(0 15px 12px #0009) drop-shadow(0 0 12px #ffb45e)}
+.locker-object img{display:block;width:100%;height:100%;object-fit:contain}
+.locker-album{left:38%;top:50%;width:19%;height:34%;transform:rotate(-5deg)}
+.locker-album:hover,.locker-album:focus-visible{transform:rotate(-3deg) scale(1.04)}
+.locker-console{left:53%;top:71%;width:13%;height:13%;transform:rotate(-4deg)}
+.locker-console:hover,.locker-console:focus-visible{transform:rotate(-3deg) scale(1.04)}
+.locker-object-label,.locker-object-hint{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:999px;background:#211b17eF;color:white;padding:6px 11px;font:800 10px "Montserrat",sans-serif;letter-spacing:.8px;opacity:0;transition:opacity .2s}
+.locker-object-label{bottom:-6px}.locker-object-hint{bottom:-31px;background:#fff;color:#3b2a1d;font-size:9px}
+.locker-object:hover .locker-object-label,.locker-object:hover .locker-object-hint,.locker-object:focus-visible .locker-object-label,.locker-object:focus-visible .locker-object-hint{opacity:1}
+.locker-spark{position:absolute;color:#ffb14b;text-shadow:0 2px 12px #ff8b26;font-size:30px;pointer-events:none;animation:locker-spark 2.5s ease-in-out infinite}
+.locker-spark-one{left:36%;top:35%}.locker-spark-two{right:34%;bottom:24%;animation-delay:.8s}
+@keyframes locker-spark{50%{transform:translateY(-8px) rotate(18deg);opacity:.55}}
+.locker-footnote{margin:15px auto 0;color:#88766a;font:600 11px "Montserrat",sans-serif}
+.about-modal{position:fixed;inset:0;z-index:10050;display:none;align-items:center;justify-content:center;padding:22px}
+.about-modal.is-open{display:flex}
+.about-modal-backdrop{position:absolute;inset:0;background:#130e0bd9;backdrop-filter:blur(7px)}
+.about-modal-dialog{position:relative;z-index:1;width:min(100%,1080px);max-height:min(92vh,900px);overflow:auto;border-radius:22px;background:#fffaf2;box-shadow:0 28px 90px #0008;animation:about-modal-in .28s ease both}
+@keyframes about-modal-in{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.about-modal-close{position:absolute;right:14px;top:12px;z-index:5;width:40px;height:40px;border:0;border-radius:50%;background:#fff;color:#33251c;font:400 28px/1 Arial;box-shadow:0 3px 14px #0002;cursor:pointer}
+.about-modal-close:hover{background:#ff7900;color:white}
+.album-dialog{padding:28px 28px 22px}
+.album-modal-heading{text-align:center;margin:0 40px 20px}
+.album-modal-heading>span{font:800 10px "Montserrat",sans-serif;letter-spacing:2px;color:#e8791c}
+.album-modal-heading h2{font:800 clamp(23px,3vw,34px) "Bangers","Oswald",sans-serif;color:#2a211b;margin:7px 0}
+.album-modal-heading p{font:500 12px "Montserrat",sans-serif;color:#78685b;margin:0}
+.about-book-spread{display:grid;grid-template-columns:1fr 12px 1fr;min-height:500px;padding:14px;border-radius:13px;background:linear-gradient(90deg,#e8d7bb,#fff8e9 4%,#f7eedc 49%,#c9b99d 50%,#fff8e9 52%,#f7efdf 96%,#c8b99f);box-shadow:inset 0 0 25px #6c53301b,0 10px 30px #402c171c}
+.book-page{position:relative;display:flex;flex-direction:column;gap:18px;padding:20px 24px;min-width:0}
+.book-page-left{background:repeating-linear-gradient(0deg,#fff8e7 0 33px,#e8d7bb 34px 35px);border-radius:5px 0 0 5px}
+.book-page-right{align-items:center;justify-content:center;background:#f8f1e6;border-radius:0 5px 5px 0;overflow:hidden}
+.book-binding{background:repeating-linear-gradient(0deg,#b5a58b 0 7px,#f8f0df 7px 17px);box-shadow:0 0 8px #5e4c3333}
+.paper-note{position:relative;text-align:left;border:0;padding:20px 20px 17px 27px;background:#fff4c9;box-shadow:0 7px 13px #5743292b;transform:rotate(-1.2deg);cursor:pointer;color:#2a211b}
+.paper-note:before{content:"";position:absolute;left:12px;top:0;bottom:0;border-left:1px solid #dfaa90}
+.paper-hole{position:absolute;left:5px;top:12px;color:#d6c6a4;font-size:9px}
+.paper-kicker{display:block;font:800 10px "Montserrat",sans-serif;letter-spacing:1px;color:#c45c14;margin-bottom:12px}
+.paper-note strong{display:block;font:600 18px/1.65 "Caveat","Comic Sans MS","Segoe Print",cursive}
+.paper-note small{display:block;margin-top:10px;color:#ad6a32;font:700 9px "Montserrat",sans-serif}
+.school-paper{background:#f7d5d2;transform:rotate(1.6deg);margin:0 10px 12px 24px}
+.school-paper strong{font-size:16px;line-height:1.6}
+.book-star{position:absolute;right:18px;bottom:12px;color:#f29a26;font-size:48px}
+.author-polaroid{position:relative;width:min(70%,270px);padding:11px 11px 15px;border:0;background:#fff;box-shadow:0 8px 20px #0003;transform:rotate(-3deg);cursor:pointer;color:#241c17;transition:transform .2s}
+.author-polaroid:hover{transform:rotate(0) scale(1.04)}
+.author-polaroid img{display:block;width:100%;height:230px;object-fit:cover;object-position:center 34%}
+.author-polaroid strong{display:block;margin:10px 0 3px;font:700 15px "Caveat","Comic Sans MS","Segoe Print",cursive}
+.author-polaroid small{display:block;font:600 10px "Montserrat",sans-serif;color:#6d5a4d}
+.author-polaroid.isabela-polaroid{transform:rotate(3deg);margin-top:-22px;margin-left:80px;width:min(64%,245px)}
+.author-polaroid.isabela-polaroid img{height:190px}
+.author-polaroid.isabela-polaroid:hover{transform:rotate(0) scale(1.04)}
+.polaroid-open{display:block;margin-top:8px;color:#d65f09;font:800 9px "Montserrat",sans-serif}
+.book-flower{position:absolute;right:20px;bottom:28px;color:#ef7d9a;font-size:60px;opacity:.8}
+.album-modal-footer{text-align:center;margin:16px 0 0;color:#9b7458;font:600 11px "Montserrat",sans-serif}
+.detail-dialog{width:min(100%,720px);padding:38px 30px 30px;text-align:center}
+.detail-photo{width:min(100%,390px);max-height:62vh;object-fit:contain;border:10px solid white;box-shadow:0 8px 28px #0003}
+.detail-photo.isabela-crop{width:min(100%,223px);height:190px;max-height:none;border:0;object-fit:cover;object-position:center 34%;box-shadow:0 8px 28px #0003;}
+.detail-dialog h2{font:800 26px "Bangers","Oswald",sans-serif;color:#2b2119;margin:15px 0 6px}
+.detail-dialog p{font:500 13px/1.7 "Montserrat",sans-serif;color:#69584c;max-width:570px;margin:10px auto}
+.github-link{display:inline-flex;align-items:center;gap:9px;margin-top:12px;padding:12px 19px;border-radius:999px;background:#f47708;color:#fff;text-decoration:none;font:800 11px "Montserrat",sans-serif;box-shadow:0 5px 0 #c95500}
+.github-link:hover{transform:translateY(-2px);background:#e96800}
+.detail-paper{max-width:570px;margin:12px auto;padding:35px 32px;background:#fff0c6;border:1px solid #ead4a0;box-shadow:0 12px 28px #59422626;transform:rotate(-1deg)}
+.detail-paper.school{background:#f7d5d2}
+.detail-paper .paper-kicker{font-size:11px}
+.detail-paper p{font:600 20px/1.75 "Caveat","Comic Sans MS","Segoe Print",cursive;color:#34271d}
+.console-dialog{width:min(100%,900px);padding:16px;background:#17191f;border:8px solid #555b62;border-radius:30px;box-shadow:inset 0 0 0 3px #858a8d,0 30px 80px #0009}
+.console-screen{padding:34px 30px 28px;border-radius:15px;background:radial-gradient(circle at 50% 0,#ffc078,#ff8b22 55%,#ef7000);box-shadow:inset 0 0 35px #8e410b88;color:#20160f;text-align:center}
+.console-screen-label{color:#63320b}
+.console-screen h2{font:900 clamp(25px,4vw,40px) "Bangers","Oswald",sans-serif;margin:8px 0;color:#20160f;text-shadow:2px 2px #ffd39b}
+.console-screen>p{font:600 12px "Montserrat",sans-serif;margin:0 0 22px;color:#512d11}
+.arcade-games{display:grid;grid-template-columns:minmax(0,380px);justify-content:center;align-items:center;gap:18px;width:100%;max-width:100%;margin:18px auto 0}
+.arcade-game-card{width:100%;min-height:270px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:2px solid #7c420e;border-radius:17px;background:#fff9ec;padding:22px;cursor:pointer;color:#2b2119;box-shadow:0 7px 0 #9e4a0a;transition:transform .2s}
+.arcade-game-card:hover{transform:translateY(-4px)}
+.arcade-game-art{height:145px;display:flex;align-items:center;justify-content:center;gap:14px;width:100%;color:#f47708}
+.arcade-game-art img{width:88px;height:125px;object-fit:contain}
+.arcade-game-art span{font:900 22px "Bangers",sans-serif;color:#e36b08}
+.volley-game-art svg{width:65px;height:65px;stroke:#f47708}
+.arcade-game-card strong{font:800 17px "Montserrat",sans-serif}
+.arcade-game-card small{font:500 12px/1.5 "Montserrat",sans-serif;color:#725d4d;min-height:31px;max-width:300px}
+.arcade-game-card b{display:flex;align-items:center;gap:7px;margin-top:5px;color:#df6500;font:900 11px "Montserrat",sans-serif}
+.console-body-caption{text-align:center;padding:12px 0 0;color:#b5b9c0;font:800 9px "Montserrat",sans-serif;letter-spacing:3px}
+.game-dialog{width:min(100%,940px);padding:24px;background:#fff9f1}
+.game-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 48px 16px 0}
+.game-heading h2{font:800 clamp(22px,3vw,30px) "Bangers","Oswald",sans-serif;color:#261c16;margin:4px 0}
+.game-heading p{font:500 11px "Montserrat",sans-serif;color:#766457;margin:4px 0}
+.game-back-button{display:flex;align-items:center;gap:7px;border:1px solid #e9c9aa;background:#fff;border-radius:999px;padding:9px 13px;color:#a54e0c;font:800 10px "Montserrat",sans-serif;cursor:pointer}
+.game-back-button svg{width:14px;height:14px}
+.milk-game-stage{position:relative;overflow:hidden;height:min(58vh,520px);min-height:340px;border:4px solid #38291d;border-radius:16px;background:linear-gradient(#b8e5f8 0%,#e8f8ff 66%,#d5a36d 66%,#a66c3f 100%);touch-action:pan-y;user-select:none}
+.milk-game-stage:before{content:"";position:absolute;inset:0 0 34% 0;background:repeating-linear-gradient(90deg,transparent 0 95px,#fff5 96px 99px),linear-gradient(180deg,#c7edff,#eaf8ff);opacity:.6}
+.milk-game-stage:after{content:"";position:absolute;left:0;right:0;bottom:31%;height:4px;background:#fff;box-shadow:0 8px 0 #fff7;opacity:.8}
+.milk-game-court-lines{position:absolute;z-index:0;left:5%;right:5%;bottom:5%;height:24%;border:3px solid #fff8;border-bottom:0;border-radius:50% 50% 0 0;pointer-events:none}
+.milk-game-hud{position:absolute;z-index:5;top:12px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:5px}
+.milk-hearts{font:900 27px/1 Arial,sans-serif;color:#f04465;letter-spacing:5px;text-shadow:0 2px 0 #fff}
+.milk-score{font:900 10px "Montserrat",sans-serif;letter-spacing:1.4px;color:#30251d;text-shadow:0 1px #fff}
+.milk-score strong{font-size:18px;color:#e96500;margin-left:5px}
+.milk-player{position:absolute;z-index:4;left:calc(50% - 48px);bottom:12px;width:96px;height:132px;object-fit:contain;cursor:grab;touch-action:none;filter:drop-shadow(0 7px 4px #0004)}
+.milk-player:active{cursor:grabbing}
+.milk-record{position:absolute;z-index:5;right:13px;bottom:12px;padding:8px 11px;border-radius:10px;background:#251d18dc;color:white;font:800 9px "Montserrat",sans-serif;letter-spacing:.7px}
+.milk-record strong{color:#ffc26d;font-size:14px;margin-left:5px}
+.milk-falling-item{position:absolute;z-index:3;width:48px;height:58px;object-fit:contain;pointer-events:none;will-change:transform}
+.milk-falling-item.is-ball{width:46px;height:46px}
+.milk-intro-overlay,.milk-gameover-overlay{position:absolute;z-index:10;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:#111a}
+.milk-intro-overlay[hidden],.milk-gameover-overlay[hidden]{display:none}
+.milk-intro-card{width:min(100%,370px);padding:25px 24px;border:3px solid #f47708;border-radius:20px;background:#fffaf1;text-align:center;box-shadow:0 15px 40px #0005}
+.milk-intro-card>span{font-size:36px}
+.milk-intro-card h3{font:800 22px "Bangers","Oswald",sans-serif;color:#2b2119;margin:10px 0}
+.milk-intro-card p{font:500 12px/1.6 "Montserrat",sans-serif;color:#6d5b4d}
+.milk-orange-button{border:0;border-radius:999px;padding:13px 24px;background:#f47708;color:white;font:900 11px "Montserrat",sans-serif;box-shadow:0 5px 0 #c65300;cursor:pointer}
+.milk-orange-button:hover{transform:translateY(-2px)}
+.game-instructions{text-align:center;color:#78685b;font:700 10px "Montserrat",sans-serif;margin:13px 0 0}
+.volley-dialog .volley-score{display:inline-block;margin-bottom:10px}
+.volley-dialog .volley-court{height:min(48vh,400px);min-height:290px}
+@media(max-width:700px){
+ .about-interactive-page{padding:25px 12px 45px}
+ .locker-scene{border-width:4px;border-radius:10px}
+ .locker-album{left:37%;top:50%;width:21%;height:34%}
+ .locker-console{left:53%;top:71%;width:14%;height:13%}
+ .locker-object-label,.locker-object-hint{display:none}
+ .about-modal{padding:8px}
+ .about-modal-dialog{max-height:96vh;border-radius:15px}
+ .album-dialog{padding:24px 10px 15px}
+ .album-modal-heading{margin:0 30px 12px}
+ .about-book-spread{min-height:0;padding:7px;grid-template-columns:1fr 7px 1fr}
+ .book-page{padding:10px 8px;gap:10px}
+ .paper-note{padding:12px 9px 10px 15px}
+ .paper-kicker{font-size:8px}
+ .paper-note strong{font-size:12px;line-height:1.5}
+ .school-paper strong{font-size:11px}
+ .paper-note small{font-size:7px}
+ .author-polaroid{width:90%;padding:6px 6px 9px}
+ .author-polaroid img{height:130px}
+ .author-polaroid strong{font-size:10px}
+ .author-polaroid small{font-size:7px}
+ .author-polaroid.isabela-polaroid{width:82%;margin-left:25px}
+ .author-polaroid.isabela-polaroid img{height:110px}
+ .polaroid-open{font-size:7px}
+ .book-flower{font-size:34px;right:3px;bottom:4px}
+ .book-star{font-size:30px;right:4px}
+ .album-modal-footer{font-size:9px}
+ .detail-dialog{padding:50px 15px 20px}
+ .console-dialog{padding:8px;border-width:5px}
+ .console-screen{padding:25px 12px 20px}
+ .arcade-games{gap:10px}
+ .arcade-game-card{padding:10px 7px}
+ .arcade-game-art{height:76px}
+ .arcade-game-art img{width:42px;height:68px}
+ .arcade-game-card strong{font-size:11px}
+ .arcade-game-card small{font-size:9px}
+ .game-dialog{padding:18px 10px}
+ .game-heading{margin-right:35px}
+ .game-heading h2{font-size:22px}
+ .milk-game-stage{min-height:350px;height:60vh}
+ .milk-player{width:82px;height:115px}
+}
+@media(max-width:420px){
+ .about-book-spread{grid-template-columns:1fr 5px 1fr}
+ .book-page{padding:8px 5px}
+ .paper-note strong{font-size:10px}
+ .school-paper strong{font-size:9px}
+ .author-polaroid img{height:100px}
+ .author-polaroid.isabela-polaroid img{height:88px}
+ .arcade-game-card small{min-height:48px}
+}
+
+.milk-falling-layer{position:absolute;inset:0;z-index:3;pointer-events:none}.milk-falling-item{position:absolute;left:0;top:0}
+body.about-modal-open{overflow:hidden}
+
+/* Refinamento dos objetos do armário: PNGs transparentes, sem moldura branca */
+.locker-album,.locker-console{filter:drop-shadow(0 7px 8px #0005);background:transparent;border:0;outline:0}
+.locker-album img,.locker-console img{background:transparent;mix-blend-mode:normal}
+.locker-album{filter:drop-shadow(0 0 7px #ff9a32aa) drop-shadow(0 8px 7px #0006)}
+.locker-album:hover,.locker-album:focus-visible{filter:drop-shadow(0 0 10px #ff9a32cc) drop-shadow(0 12px 9px #0007)}
+.locker-console{filter:drop-shadow(0 8px 8px #0008)}
+.milk-intro-record{margin:10px auto 14px!important;padding:9px 12px;border-radius:10px;background:#fff0d9;color:#8d4309!important;font-weight:800!important}
+.milk-intro-record strong{font-size:19px;color:#e86d05}
+.milk-settings-button,.milk-reset-button{display:block;width:100%;margin:8px 0;border:1px solid #e8bd91;border-radius:999px;padding:10px 14px;background:#fff;color:#9c4b0b;font:800 10px "Montserrat",sans-serif;cursor:pointer}
+.milk-settings-panel{margin:8px 0 13px;padding:10px;border-radius:12px;background:#fff3e5;border:1px dashed #e8a15b}
+.milk-settings-panel p{margin:0 0 6px}
+.milk-reset-button{background:#fff0ef;color:#b6382e;border-color:#e9b3ad}
+#milk-reset-feedback{display:block;min-height:15px;color:#49834a;font:700 9px "Montserrat",sans-serif}
+.volley-toolbar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.volley-toolbar label{font:800 10px "Montserrat",sans-serif;color:#6c5140}
+.volley-toolbar select{border:1px solid #e6c6a9;border-radius:999px;padding:9px 13px;background:white;color:#493426;font:700 11px "Montserrat",sans-serif}
+.volley-toolbar .milk-orange-button{padding:10px 15px;font-size:9px}
+.volley-scoreboard{display:flex;justify-content:center;align-items:center;gap:18px;margin:0 auto 10px;color:#4b3325;font:900 13px "Montserrat",sans-serif}
+.volley-scoreboard span{padding:7px 14px;border-radius:999px;background:#fff0df}
+.volley-scoreboard strong{font-size:20px;color:#e86d05;margin-left:7px}
+.volley-game-wrap{position:relative;width:100%;overflow:hidden;border:4px solid #4b3325;border-radius:15px;background:#d5efff}
+#volley-canvas{display:block;width:100%;height:auto;aspect-ratio:9/5;touch-action:none}
+.volley-touch-count{position:absolute;top:12px;padding:7px 10px;border-radius:9px;background:#211b17dd;color:#fff;font:800 9px "Montserrat",sans-serif;pointer-events:none}
+.volley-touch-count.left{left:12px}.volley-touch-count.right{right:12px}
+.volley-message{position:absolute;left:50%;bottom:9px;transform:translateX(-50%);max-width:94%;padding:7px 12px;border-radius:999px;background:#211b17d9;color:#fff;text-align:center;white-space:nowrap;font:700 9px "Montserrat",sans-serif;pointer-events:none}
+.volley-result-overlay{position:absolute;inset:0;z-index:4;display:grid;place-items:center;background:#1b140fc9;padding:15px}
+.volley-result-overlay[hidden]{display:none}
+.volley-result-overlay>div{width:min(100%,340px);padding:24px;border:3px solid #f47708;border-radius:18px;background:#fff9f1;text-align:center}
+.volley-result-overlay h3{margin:0 0 8px;color:#e86d05;font:900 28px "Bangers","Oswald",sans-serif}
+.volley-result-overlay p{color:#634c3b;font:700 12px/1.5 "Montserrat",sans-serif}
+@media(max-width:600px){.volley-toolbar{gap:7px}.volley-scoreboard{gap:7px;font-size:10px}.volley-scoreboard span{padding:7px 9px}.volley-scoreboard strong{font-size:16px}.volley-message{font-size:7px;white-space:normal;width:90%}.volley-touch-count{top:7px;font-size:7px;padding:6px}}
+
+/* Links GitHub das autoras no rodapé */
+.footer-socials a.footer-github-link{display:flex;width:auto;min-width:48px;height:44px;padding:0 12px;gap:8px;border-radius:999px;font:700 10px "Montserrat",sans-serif;text-decoration:none;white-space:nowrap}
+.footer-socials a.footer-github-link svg{flex:0 0 20px;width:20px;height:20px}
+.footer-socials a.footer-github-link span{display:inline}
+@media(max-width:520px){.footer-socials{gap:8px;flex-wrap:wrap}.footer-socials a.footer-github-link{padding:0 9px;font-size:9px}}

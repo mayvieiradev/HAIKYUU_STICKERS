@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Configurações e privacidade do Haikyuu Stickers.">
+<title>Configurações | HAIKYUU STICKERS</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="configuracoes.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body class="settings-page">
+<input type="checkbox" id="menu-toggle" class="menu-toggle">
+<header class="topbar">
+<nav class="main-nav" aria-label="Navegação principal">
+      <a class="brand-mark" href="inicial.html" aria-label="Haikyuu Stickers — Início"><img src="logo-haikyuustickers.png" alt="Logo Haikyuu Stickers"></a>
+<a class="nav-button" href="inicial.html"><i data-lucide="house"></i><span>Início</span></a>
+<a class="nav-button" href="inicial.html#colecoes"><i data-lucide="layers"></i><span>Coleção</span></a>
+<a class="nav-button" href="favoritos.html"><i data-lucide="heart"></i><span>Favoritos</span></a>
+<a class="nav-button" href="loja.html"><i data-lucide="shopping-bag"></i><span>Loja</span></a>
+<a class="nav-button" href="carrinho.html"><i data-lucide="shopping-cart"></i><span>Carrinho</span></a>
+</nav>
+<div class="header-right">
+  <div class="quick-tools" aria-label="Personalização e acessibilidade">
+    <button class="tool-button" id="theme-toggle" type="button"
+      aria-label="Ativar tema escuro" title="Alternar tema">
+      <i data-lucide="moon"></i>
+    </button>
+
+    <button class="tool-button" id="font-decrease" type="button"
+      aria-label="Diminuir texto" title="Diminuir texto">A−</button>
+
+    <button class="tool-button" id="font-increase" type="button"
+      aria-label="Aumentar texto" title="Aumentar texto">A+</button>
+
+    <button class="tool-button" id="contrast-toggle" type="button"
+      aria-label="Ativar alto contraste" title="Alto contraste">
+      <i data-lucide="contrast"></i>
+    </button>
+  </div>
+
+  <a class="profile-button" href="PerfilUsuario.html"
+    aria-label="Voltar ao meu perfil">
+    <span class="profile-image image-placeholder avatar">
+      <img class="js-profile-avatar" src="iconperfilLEVI.jpe" alt="">
+    </span>
+  </a>
+
+  <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">☰</label>
+</div>
+</header>
+
+
+
+<main class="settings-main">
+<section class="settings-hero">
+<div class="settings-gear" aria-hidden="true"><i data-lucide="settings"></i></div>
+<div class="settings-hero-copy"><h1 data-i18n="title">CONFIGURAÇÕES</h1><p data-i18n="subtitle">Personalize sua experiência em Haikyuu Stickers</p></div>
+<img src="Karasuno_Team_png.webp" alt="Equipe Karasuno reunida" class="karasuno-team">
+<span class="hero-orb orb-one"></span><span class="hero-orb orb-two"></span>
+</section>
+<form id="settings-form" novalidate>
+<section class="settings-group">
+<h2 data-i18n="display">Preferências de Exibição</h2>
+<div class="settings-card">
+<div class="setting-row">
+<div class="setting-icon"><i data-lucide="moon"></i></div><div class="setting-copy"><strong data-i18n="theme">Tema do Site</strong><span data-i18n="themeHint">Escolha a aparência da plataforma</span></div>
+<div class="theme-segment"><button type="button" data-theme="light" class="active">Claro</button><button type="button" data-theme="dark">Escuro</button></div>
+</div>
+<div class="setting-row">
+<div class="setting-icon"><i data-lucide="globe"></i></div><div class="setting-copy"><strong data-i18n="language">Idioma</strong><span data-i18n="languageHint">Selecione o idioma da plataforma</span></div>
+<label class="select-control"><span class="visually-hidden">Idioma     </span><select id="settings-language"><option value="pt-BR">Português</option><option value="en">English</option><option value="es">Español</option></select></label>
+</div>
+</div>
+<div class="settings-card accessibility-card">
+<div class="setting-row">
+<div class="setting-icon"><i data-lucide="accessibility"></i></div><div class="setting-copy"><strong>Acessibilidade</strong><span>Ajuste a leitura e o contraste da página</span></div>
+<div class="accessibility-controls"><button type="button" id="font-smaller" aria-label="Diminuir tamanho do texto">A−</button><button type="button" id="font-larger" aria-label="Aumentar tamanho do texto">A+</button><label><input type="checkbox" id="high-contrast"> Alto contraste</label></div>
+</div>
+</div>
+</section>
+<section class="settings-group">
+<h2 data-i18n="notifications">Notificação</h2>
+<div class="settings-card">
+<div class="setting-row">
+<div class="setting-icon"><i data-lucide="bell-ring"></i></div><div class="setting-copy"><strong data-i18n="notificationTitle">Notificações</strong><span data-i18n="notificationHint">Receba avisos e atualizações</span></div>
+<label class="switch-control"><input id="settings-notifications" type="checkbox"><span class="switch-slider"></span><span class="visually-hidden"></span></label>
+</div>
+<p class="permission-note" id="notification-status" role="status">A preferência será aplicada ao salvar.</p>
+</div>
+</section>
+<section class="settings-group">
+<h2 data-i18n="account">Conta e Privacidade</h2>
+<div class="settings-card action-card">
+<button type="button" class="settings-action" id="open-edit-profile"><span class="setting-icon"><i data-lucide="user-round"></i></span><span class="setting-copy"><strong data-i18n="editProfile">Alterar perfil</strong><span data-i18n="editProfileHint">Altere seu perfil e suas informações</span></span><i data-lucide="chevron-right" class="action-chevron"></i></button>
+<button type="button" class="settings-action" id="open-password"><span class="setting-icon"><i data-lucide="key-round"></i></span><span class="setting-copy"><strong data-i18n="changePassword">Alterar senha</strong><span data-i18n="changePasswordHint">Altere sua senha de acesso</span></span><i data-lucide="chevron-right" class="action-chevron"></i></button>
+</div>
+</section>
+<section class="settings-group">
+<h2 data-i18n="export">Exportar</h2>
+<div class="settings-card action-card">
+<button type="button" class="settings-action" id="export-collection"><span class="setting-icon"><i data-lucide="download"></i></span><span class="setting-copy"><strong data-i18n="exportTitle">Exportar coleção</strong><span data-i18n="exportHint">Baixe uma lista dos seus photcards em PDF</span></span><i data-lucide="chevron-right" class="action-chevron"></i></button>
+</div>
+</section>
+<section class="settings-group danger-group">
+<h2 data-i18n="delete">Excluir Conta</h2>
+<div class="settings-card action-card">
+<button type="button" class="settings-action" id="delete-account"><span class="setting-icon"><i data-lucide="trash-2"></i></span><span class="setting-copy"><strong data-i18n="deleteTitle">Excluir conta</strong><span data-i18n="deleteHint">Remova permanentemente os dados locais da sua conta</span></span><i data-lucide="chevron-right" class="action-chevron"></i></button>
+</div>
+</section>
+
+<div class="settings-savebar">
+    <p id="last-updated">
+        Última atualização: ainda não salva
+    </p>
+
+    <div class="settings-buttons">
+        <button type="button" class="cancel-settings" id="cancel-settings">
+            Cancelar
+        </button>
+
+        <button type="submit" class="save-settings">
+            <i data-lucide="save"></i>
+            Salvar Alterações
+        </button>
+    </div>
+</div>
+
+
+
+
+<p class="settings-feedback" id="settings-feedback" role="status" aria-live="polite"></p>
+</form>
+</main>
+<label for="menu-toggle" class="menu-overlay" aria-label="Fechar menu"></label>
+
+<aside class="side-menu" aria-label="Menu lateral">
+    <div class="menu-heading">MENU</div>
+
+    <nav>
+      <a  href="inicial.html"><i data-lucide="house"></i><span>INÍCIO</span></a>
+      <a href="colecao.html"><i data-lucide="layers"></i><span>COLEÇÃO</span></a>
+      <a href="favoritos.html"><i data-lucide="heart"></i><span>FAVORITOS</span></a>
+      <a href="loja.html"><i data-lucide="shopping-bag"></i><span>LOJA</span></a>
+      <a href="carrinho.html"><i data-lucide="shopping-cart"></i><span>CARRINHO</span></a>
+      <a href="PerfilUsuario.html"><i data-lucide="user-round"></i><span>MEU PERFIL</span></a>
+      <a class="menu-current"  href="Configuracoes.html"><i data-lucide="settings"></i><span>CONFIGURAÇÕES</span></a>
+      <a href="sobre.html"><i data-lucide="info"></i><span>SOBRE O PROJETO</span></a>
+    </nav>
+
+    <label for="menu-toggle" class="close-menu">
+        <span>FECHAR MENU</span>
+        <i data-lucide="x"></i>
+    </label>
+</aside>
+<div class="password-backdrop" id="password-modal" aria-hidden="true">
+<section class="password-dialog" role="dialog" aria-modal="true" aria-labelledby="password-heading">
+<button type="button" class="password-close" id="close-password" aria-label="Fechar janela">×</button>
+<div class="password-art"><img src="imagem_card_alterarsenha.jpe" alt="Ilustração dos jogadores do Karasuno"></div>
+<form id="password-form" class="password-fields">
+<h2 id="password-heading">Alterar senha</h2>
+<label for="current-password">Senha atual</label><input id="current-password" type="password" autocomplete="current-password" placeholder="Insira a senha atual" required>
+<label for="new-password">Nova senha</label><input id="new-password" type="password" autocomplete="new-password" minlength="8" placeholder="Insira sua nova senha (8 caracteres)" required>
+<label for="confirm-password">Confirmar nova senha</label><input id="confirm-password" type="password" autocomplete="new-password" minlength="8" placeholder="Repita a nova senha" required>
+<p id="password-feedback" role="status" aria-live="polite"></p>
+<button type="submit" class="save-settings password-submit">ALTERAR SENHA</button>
+<p class="password-demo-note">Protótipo: a troca real de credenciais exige integração com autenticação no servidor.</p>
+</form>
+</section>
+</div>
+<div class="confirm-backdrop" id="delete-modal" aria-hidden="true"><section class="confirm-dialog" role="alertdialog" aria-modal="true" aria-labelledby="delete-heading"><h2 id="delete-heading">Excluir dados da conta?</h2><p>Esta ação remove os dados locais do perfil, preferências e carrinho deste navegador. Não é possível desfazer.</p><div><button type="button" id="cancel-delete" class="cancel-action">Cancelar</button><button type="button" id="confirm-delete" class="danger-action">Excluir dados</button></div></section></div>
+<div class="settings-loading" aria-hidden="true"><span><i data-lucide="settings"></i></span></div>
+<script src="https://unpkg.com/lucide@latest"></script><script src="extras.js"></script>
+<script src="script.js"></script>
+<script src="configuracoes.js"></script>
+
+<footer class="site-footer">
+    <div class="footer-content">
+      <h2>CONTATO E REDES</h2>
+      <div class="footer-socials" aria-label="Contato e redes sociais">
+        <a href="https://www.instagram.com/haikyuustickers?evlk=cmljbDZlbnpwd3Jkn" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:contato@example.com" aria-label="E-mail" title="E-mail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.5 2.1 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.6.5-1-.1-2.4-.8-3.7-1.9-1.1-1-1.9-2.3-2.1-3.3-.1-.8.1-1.6.5-2.2Z" fill="currentColor"/></svg>
+        </a>
+        <a class="footer-github-link" href="https://github.com/mayvieiradev" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Mayara Vieira" title="GitHub de Mayara"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Mayara Vieira</span></a><a class="footer-github-link" href="https://github.com/iszastar" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Isabela Borges" title="GitHub de Isabela"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Isabela Borges</span></a>
+      </div>
+      <p class="copyright">© 2026 <strong>MAYBEL TECHNOLOGY</strong> · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+<script src="idioma-global.js"></script>
+</body></html>

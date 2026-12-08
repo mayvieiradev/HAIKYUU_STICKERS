@@ -1,0 +1,489 @@
+
+/* =========================================
+   1. IMPORTAÇÃO DE FONTES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+
+/* =========================================
+   2. VARIÁVEIS GLOBAIS
+========================================= */
+
+:root {
+    --orange: #f58216;
+    --orange-dark: #d96b08;
+    --ink: #252321;
+    --muted: #77716b;
+    --cream: #fffaf5;
+    --line: #eee4da;
+}
+
+
+/* =========================================
+   3. RESET E CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 8% 5%, #ffe9d4 0, transparent 35%), var(--cream);
+    font-family: Nunito, system-ui, sans-serif;
+    color: var(--ink);
+    display: grid;
+    place-items: center;
+    padding: 28px;
+}
+
+
+/* =========================================
+   4. ESTRUTURA PRINCIPAL
+========================================= */
+
+.login-shell {
+    width: min(100%, 1040px);
+}
+
+.login-card {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    background: #fff;
+    border: 1px solid #f0e6dc;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 22px 65px #9e6a3014;
+    min-height: 570px;
+}
+
+
+/* =========================================
+   5. IDENTIDADE VISUAL / LOGO
+========================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 900;
+    letter-spacing: .05em;
+    margin: 0 0 22px 8px;
+}
+
+.brand img {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+}
+
+.brand b {
+    color: var(--orange);
+}
+
+
+/* =========================================
+   6. PAINEL VISUAL / ILUSTRAÇÃO
+========================================= */
+
+.visual {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #ffb14f, #f47b12 75%);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: 400px;
+}
+
+/* Círculos decorativos */
+
+.visual:before {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    border: 1px solid #ffffff65;
+    border-radius: 50%;
+    top: -110px;
+    left: -140px;
+}
+
+.visual:after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid #ffffff55;
+    border-radius: 50%;
+    bottom: -120px;
+    right: -80px;
+}
+
+/* Quadra de vôlei */
+
+.court-lines {
+    position: absolute;
+    inset: 35px;
+    border: 2px solid #fff8;
+    border-radius: 12px;
+}
+
+.court-lines:before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    border-left: 2px solid #fff8;
+}
+
+.court-lines:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border-top: 2px solid #fff8;
+}
+
+/* Imagem principal */
+
+.visual img {
+    position: relative;
+    z-index: 1;
+    max-width: 92%;
+    max-height: 440px;
+    object-fit: contain;
+    filter: drop-shadow(0 16px 16px #72370038);
+}
+
+/* Etiqueta decorativa */
+
+.volley {
+    position: absolute;
+    z-index: 2;
+    top: 44px;
+    left: 48px;
+    font-size: 12px;
+    line-height: 1.25;
+    font-weight: 900;
+    letter-spacing: .18em;
+    color: #fff;
+    background: #28231f;
+    padding: 10px 13px;
+    border-radius: 7px;
+    transform: rotate(-5deg);
+}
+
+
+/* =========================================
+   7. ÁREA DO FORMULÁRIO
+========================================= */
+
+.form-area {
+    padding: 58px clamp(28px, 6vw, 76px);
+    align-self: center;
+}
+
+/* Texto introdutório */
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: .15em;
+    color: var(--orange-dark);
+}
+
+h1 {
+    font-size: clamp(32px, 4vw, 43px);
+    line-height: 1.08;
+    margin: 12px 0;
+    color: #262321;
+    font-weight: 900;
+    letter-spacing: -.04em;
+}
+
+h1 span {
+    color: var(--orange);
+}
+
+.intro {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 28px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   8. CAMPOS DE ENTRADA
+========================================= */
+
+form label {
+    font-size: 13px;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    height: 49px;
+    border: 1px solid #e7dfd7;
+    border-radius: 11px;
+    padding: 0 14px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    outline: none;
+    background: #fff;
+    transition: .18s;
+}
+
+input:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px #f582161c;
+}
+
+
+/* =========================================
+   9. CAMPO DE SENHA
+========================================= */
+
+.password-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 19px;
+}
+
+.password-label a,
+.signup a {
+    color: var(--orange-dark);
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.password-wrap {
+    position: relative;
+}
+
+.password-wrap input {
+    padding-right: 48px;
+}
+
+.password-wrap button {
+    position: absolute;
+    right: 8px;
+    top: 7px;
+    width: 35px;
+    height: 35px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #756d65;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+
+/* =========================================
+   10. BOTÃO DE ENVIO
+========================================= */
+
+.submit {
+    width: 100%;
+    height: 50px;
+    margin-top: 22px;
+    border: 0;
+    border-radius: 11px;
+    background: var(--orange);
+    color: white;
+    font: 800 15px Nunito, sans-serif;
+    cursor: pointer;
+    box-shadow: 0 8px 16px #f582162c;
+    transition: transform .15s, background .15s;
+}
+
+.submit:hover {
+    background: var(--orange-dark);
+    transform: translateY(-1px);
+}
+
+.submit span {
+    float: right;
+    margin-right: 17px;
+    font-size: 20px;
+    line-height: 17px;
+}
+
+
+/* =========================================
+   11. MENSAGENS E FEEDBACK
+========================================= */
+
+.message {
+    min-height: 18px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: #b34b16;
+}
+
+
+/* =========================================
+   12. CADASTRO E NAVEGAÇÃO
+========================================= */
+
+.signup {
+    text-align: center;
+    margin: 24px 0 15px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    color: #8a8179;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   13. RODAPÉ
+========================================= */
+
+footer {
+    text-align: center;
+    color: #9a9188;
+    font-size: 12px;
+    padding: 22px 0;
+}
+
+footer span {
+    color: var(--orange);
+}
+
+
+/* =========================================
+   14. EFEITOS DE HOVER
+========================================= */
+
+.back:hover,
+.password-label a:hover,
+.signup a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   15. RESPONSIVIDADE - DISPOSITIVOS MÓVEIS
+========================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 16px;
+    }
+
+    .login-card {
+        grid-template-columns: 1fr;
+        border-radius: 22px;
+    }
+
+    .visual {
+        min-height: 190px;
+        max-height: 210px;
+    }
+
+    .visual img {
+        max-height: 210px;
+        max-width: 60%;
+    }
+
+    .court-lines {
+        inset: 18px;
+    }
+
+    .volley {
+        top: 24px;
+        left: 28px;
+    }
+
+    .form-area {
+        padding: 34px 26px 30px;
+    }
+
+    .brand {
+        margin-left: 4px;
+    }
+
+    .login-shell {
+        max-width: 470px;
+    }
+}
+
+
+/* =========================================
+   16. ACESSIBILIDADE / MOVIMENTO REDUZIDO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+
+/* =========================================
+   OLHINHO DA SENHA
+========================================= */
+
+.password-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrap input {
+    padding-right: 48px;
+}
+
+.password-wrap button {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+
+    color: #756d65;
+    font-size: 17px;
+
+    cursor: pointer;
+    transition: .2s;
+}
+
+.password-wrap button:hover {
+    background: #fff1e5;
+    color: var(--orange);
+}

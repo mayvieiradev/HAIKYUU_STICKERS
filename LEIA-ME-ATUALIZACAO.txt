@@ -1,0 +1,67 @@
+HAIKYUU STICKERS — atualização de perfil e configurações
+
+Como abrir:
+- Extraia a pasta HAIKYUU_STICKERS_ATUALIZADO.
+- Abra inicial.html em um navegador (para melhor funcionamento, use um servidor local simples).
+
+Alterações:
+- Perfil com bio e bolas de vôlei SVG decorativas no banner.
+- Edição do perfil em rascunho: as mudanças do formulário só são persistidas ao clicar em Salvar alterações.
+- Nova página Configuracoes.html com tema, idioma, notificações, acessibilidade, atalhos de conta, exportação imprimível em PDF e confirmação de remoção dos dados locais.
+- Animações suaves com respeito a prefers-reduced-motion.
+- Modal de alteração de senha com imagem do pacote, fundo escurecido/desfocado, foco acessível e validação de campos.
+
+Limites importantes do protótipo:
+- Os dados são guardados no localStorage do navegador, não em um banco de dados.
+- A exclusão remove dados locais do navegador atual; não exclui uma conta em servidor.
+- O formulário de senha valida os campos, mas a troca real exige API/backend de autenticação. Por segurança, nenhuma senha é gravada no localStorage.
+- A exportação abre uma página imprimível; escolha “Salvar como PDF” na janela de impressão.
+- O seletor de idioma registra a preferência e altera o idioma do documento; a tradução completa das demais páginas requer arquivos de idioma e integração adicional.
+
+
+Página Minha Coleção:
+- A página colecao.html foi criada e está ligada aos links de navegação já existentes.
+- Os seis álbuns possuem 16 espaços de figurinhas; os totais iniciais são Karasuno 7, Nekoma 4, Aoba Johsai 2, Shiratorizawa 2, Fukurodani 2 e Flamengo 5.
+- Clique em VER ÁLBUM para abrir album.html?team=...; todos os times usam a mesma página-modelo dinâmica.
+- A grade exibe somente os arquivos de figurinha encontrados nas pastas dos times. Neste pacote: Karasuno (4), Nekoma (2), Aoba Johsai (1), Shiratorizawa (1), Fukurodani (1) e Flamengo (5), totalizando 14 cards.
+- O coração alterna o estado de favorito e salva a seleção no localStorage. O botão “i” aponta para jogador.html com os parâmetros do time e do jogador; essa página de detalhes fica para implementação futura.
+- O card-bloqueado.png é usado como imagem de contingência se algum arquivo de figurinha não carregar; não são criados espaços extras que aumentem artificialmente a quantidade do álbum.
+- Os controles de tema, tamanho de texto e alto contraste reutilizam as preferências das demais telas.
+
+
+Nova página dinâmica de álbum:
+- album.html é a única página-modelo para todos os times; o parâmetro ?team seleciona o conteúdo.
+- album.js contém o catálogo de imagens e nomes dos jogadores; album.css contém o layout responsivo, tooltips e animações.
+- A bola decorativa da coleção usa bola-volei-recortada.png, com fundo removido para se integrar ao banner.
+
+
+CORREÇÃO — ÁLBUNOS COM 16 ESPAÇOS:
+- Todos os seis álbuns possuem exatamente 16 espaços, totalizando 96 figurinhas.
+- As imagens de cards existentes nas pastas das equipes são tratadas como figurinhas conquistadas.
+- Os espaços restantes exibem card-bloqueado.png e mostram uma dica ao passar o mouse/focar: “Figurinha bloqueada! Se quiser, é só comprar na loja.”
+- Clicar em um card bloqueado leva à loja (loja.html).
+- A coleção apresenta os totais de cards encontrados nas pastas: Karasuno 4, Nekoma 2, Aoba Johsai 1, Shiratorizawa 1, Fukurodani 1 e Flamengo 5.
+- O progresso geral considera 14 de 96 figurinhas.
+- O tooltip dos botões de favorito e informação agora aparece acima do card, sem ser cortado.
+- Escudos padronizados em moldura com object-fit: contain para preservar formatos quadrados e verticais.
+- Animações adicionais de entrada progressiva, destaque do escudo, banner, barra de progresso, cards e coração.
+- Os dados de conquista exibidos são definidos pelos arquivos presentes no projeto. Para registrar novas conquistas de forma dinâmica após compras, será necessária integração futura com a loja/backend.
+
+
+ATUALIZAÇÃO — VERSÃO 03
+- NOVO extras.css / extras.js: cursor personalizado, contador do carrinho em todas as páginas, animação do carrinho com faíscas,
+  cores por raridade e alto contraste em todos os elementos. Estão ligados em todas as páginas.
+- CURSOR: abra extras.css, seção "1) CURSOR PERSONALIZADO". Os PNGs ficam na pasta cursores/ (cursor-normal.png e cursor-clique.png).
+- NOVO catalogo.js: lista única de figurinhas (usada por Favoritos, Início, Coleção e Perfil).
+- NOVA página favoritos.html (+ favoritos.css e favoritos.js): mostra as figurinhas favoritadas; clicar abre jogador.html.
+- Início: "Meus álbuns" agora calculado a partir do catálogo (mesmos números da Coleção).
+- Perfil: contador de favoritos corrigido (havia dois elementos com o mesmo id).
+- Configurações: o alto contraste agora usa a mesma preferência do botão do cabeçalho.
+- Links corrigidos: Configuracoes.html (maiúscula), albuns.html -> colecao.html, Favoritos -> favoritos.html.
+
+ATUALIZAÇÃO — SOBRE NÓS E MILK RUSH
+- Rodapés: agora exibem os GitHubs de Mayara Vieira (@mayvieiradev) e Isabela Borges (@iszastar).
+- Milk Rush: recorde sincronizado entre o HUD da partida e a tela inicial; o botão de configurações abre o painel de reset, que atualiza os dois locais.
+- Armário: álbum ampliado e videogame reduzido/reposicionado para ficarem apoiados na prateleira.
+- Foto da Isabela: a visualização ampliada mantém o mesmo recorte da miniatura do álbum.
+- Arcade: KageHina Volley Duel removido; o videogame abre somente o Milk Rush.

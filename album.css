@@ -1,0 +1,180 @@
+/* Página dinâmica dos álbuns */
+.album-page{background:#fff9f3}
+.album-main{padding-top:12px}
+.album-breadcrumb{display:flex;align-items:center;gap:10px;margin:2px 0 13px;color:#8e8178;font:600 13px Montserrat,sans-serif}
+.album-breadcrumb a{color:#c9650b;text-decoration:none}.album-breadcrumb a:hover{text-decoration:underline}
+.album-hero{--team-accent:#f58216;min-height:190px;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:24px;padding:25px clamp(20px,4vw,54px);border-radius:23px;color:white;background:linear-gradient(112deg,var(--team-accent),color-mix(in srgb,var(--team-accent),#b53d00 25%));box-shadow:0 12px 26px rgba(117,61,18,.13)}
+.album-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(130deg,transparent 0 95px,rgba(255,255,255,.12) 96px 108px,transparent 109px 155px)}
+.album-emblem{width:118px;height:118px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.96);padding:10px;box-shadow:0 6px 16px #54230030}
+.album-emblem img{width:100%;height:100%;object-fit:contain}
+.album-hero-copy{position:relative;z-index:2;max-width:55%}
+.album-eyebrow{font:800 10px Montserrat,sans-serif;letter-spacing:2px;opacity:.85}
+.album-hero-copy h1{font:900 clamp(36px,5vw,64px)/1 Oswald,sans-serif;font-style:italic;margin:9px 0;letter-spacing:1px}
+.album-hero-copy p{font:600 clamp(13px,1.7vw,19px) Montserrat,sans-serif;margin:0}
+.album-team-banner{position:absolute;right:2%;bottom:-8%;height:115%;width:40%;object-fit:contain;object-position:right bottom;filter:drop-shadow(0 6px 6px #44200035);pointer-events:none}
+.album-summary{display:flex;align-items:center;gap:17px;margin:17px 0 33px;padding:13px 20px;background:#fff;border:1px solid #f0d5bc;border-radius:15px;box-shadow:0 6px 18px #70451b0a}
+.album-summary-icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:#fff0e2;color:#ed790d;flex:none}.album-summary-icon svg{width:27px;height:27px}
+.album-summary-count{display:flex;flex-direction:column;gap:2px;min-width:170px}.album-summary-count strong{font:800 24px Oswald,sans-serif}.album-summary-count span{font:500 11px Montserrat,sans-serif;color:#82766e}
+.album-summary-divider{height:37px;width:1px;background:#e8d8ca}.album-summary-percent{font:800 22px Oswald,sans-serif;white-space:nowrap}
+.album-summary-track{height:9px;flex:1;background:#eee8e2;border-radius:99px;overflow:hidden}.album-summary-track span{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#ff9b17,#e96600);transition:width .65s cubic-bezier(.2,.8,.2,1)}
+.album-stickers-section{padding:0 0 50px}.album-section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}
+.album-section-kicker{font:800 10px Montserrat,sans-serif;letter-spacing:1.7px;color:#d96b0a}.album-section-head h2{font:900 clamp(25px,3.2vw,37px) Oswald,sans-serif;margin:3px 0 4px;color:#1b1917}.album-section-head h2 span{color:#e8750b}.album-section-head p{font:500 13px Montserrat,sans-serif;color:#82766e;margin:0}
+.album-search{height:43px;width:min(290px,40%);display:flex;align-items:center;gap:9px;padding:0 13px;border:1px solid #ead7c7;background:#fff;border-radius:24px;color:#6c625a}.album-search svg{width:18px;flex:none}.album-search input{width:100%;border:0;outline:0;background:transparent;font:500 12px Montserrat,sans-serif;color:#25211e}
+.player-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:23px}
+.player-sticker{min-width:0;padding:9px 9px 13px;border:1px solid #efc49e;border-radius:15px;background:linear-gradient(155deg,#fff 0%,#fffaf5 70%,#fff0e1 100%);box-shadow:0 5px 0 #f5ddc8,0 10px 22px #47290d13;animation:stickerEnter .5s both;animation-delay:var(--card-delay,0ms);transition:transform .25s,box-shadow .25s}
+.player-sticker:hover{transform:translateY(-6px) rotate(-.3deg);box-shadow:0 8px 0 #f2d5bb,0 17px 28px #47290d20}
+.sticker-image-wrap{position:relative;overflow:hidden;border-radius:9px;background:#fff3e8;aspect-ratio:3/4;display:grid;place-items:center}
+.sticker-art{display:block;width:100%;height:100%;object-fit:contain;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.player-sticker:hover .sticker-art{transform:scale(1.025)}
+.sticker-action{position:absolute;top:10px;width:37px;height:37px;display:grid;place-items:center;border:1px solid #e9d7c6;border-radius:50%;background:rgba(255,255,255,.96);color:#25211e;box-shadow:0 3px 9px #28190e20;cursor:pointer;transition:transform .2s,background .2s,color .2s,border-color .2s;text-decoration:none}
+.sticker-action:hover{transform:scale(1.1)}
+.sticker-action svg{width:19px;height:19px;stroke-width:2.3}
+.favorite-action{left:10px}.info-action{right:10px}
+.favorite-action.is-favorite{background:#ed6a83;color:white;border-color:#ed6a83}
+.favorite-action.is-favorite svg{fill:currentColor}
+.sticker-action:focus-visible{outline:3px solid #ff9a3d;outline-offset:3px}
+.sticker-caption{padding:11px 5px 0}.sticker-team-label{font:800 9px Montserrat,sans-serif;letter-spacing:1.3px;color:#d87519;text-transform:uppercase}.sticker-caption h3{font:800 18px Oswald,sans-serif;margin:3px 0 0;color:#1c1916}
+.empty-search{padding:30px;text-align:center;color:#86776b;font:600 14px Montserrat,sans-serif;background:#fff;border:1px dashed #e8c5a5;border-radius:12px}
+.album-footnote{display:flex;align-items:center;justify-content:center;gap:7px;margin:28px 0 0;color:#9a8170;font:600 11px Montserrat,sans-serif}.album-footnote svg{width:15px;color:#e66b7e}
+.album-toast{position:fixed;left:50%;bottom:25px;z-index:150;transform:translate(-50%,15px);padding:12px 19px;border-radius:30px;background:#211d1a;color:#fff;font:700 12px Montserrat,sans-serif;box-shadow:0 8px 25px #0003;opacity:0;visibility:hidden;transition:.25s;white-space:nowrap}.album-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.album-page .hero-ball img{filter:none}
+.dark-theme.album-page{background:#171513;color:#f6eee7}.dark-theme .album-summary,.dark-theme .player-sticker,.dark-theme .album-search,.dark-theme .empty-search{background:#28231f;border-color:#59412e}.dark-theme .album-section-head h2,.dark-theme .sticker-caption h3{color:#fff}.dark-theme .album-section-head p,.dark-theme .album-summary-count span{color:#c4b4a7}.dark-theme .album-search input{color:#fff}.dark-theme .album-summary-divider{background:#5a4738}.dark-theme .album-summary-track{background:#494039}.dark-theme .sticker-image-wrap{background:#362d26}
+.high-contrast.album-page .player-sticker,.high-contrast.album-page .album-summary{border:2px solid #000}.high-contrast.album-page .sticker-action{border:2px solid #000}
+@keyframes stickerEnter{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:720px){.album-hero{min-height:170px;gap:14px;padding:20px 16px}.album-emblem{width:76px;height:76px;padding:7px}.album-hero-copy{max-width:70%}.album-hero-copy h1{font-size:35px}.album-team-banner{width:42%;height:76%;opacity:.65}.album-summary{gap:10px;padding:12px}.album-summary-count{min-width:0}.album-summary-count strong{font-size:20px}.album-summary-count span{font-size:9px}.album-summary-divider{height:30px}.album-summary-percent{font-size:19px}.album-section-head{align-items:flex-start;flex-direction:column}.album-search{width:100%}.player-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.player-sticker{padding:6px 6px 10px}.sticker-action{width:33px;height:33px;top:7px}.favorite-action{left:7px}.info-action{right:7px}.sticker-caption h3{font-size:16px}}
+@media(max-width:390px){.album-emblem{width:60px;height:60px}.album-hero-copy h1{font-size:29px}.album-hero-copy p{font-size:11px}.album-summary-icon{display:none}.album-summary-count span{max-width:100px}.album-summary-percent{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.album-page *,.album-page *:before,.album-page *:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* AJUSTES DE INTERAÇÃO E APRESENTAÇÃO */
+.album-hero{background:linear-gradient(112deg,var(--team-accent,#f58216),color-mix(in srgb,var(--team-accent,#f58216),#8e3700 27%))}
+.album-emblem{
+  width:116px;height:116px;flex:0 0 116px;padding:12px;
+  border:3px solid rgba(255,255,255,.82);border-radius:24px;
+  background:linear-gradient(145deg,#fff,#fff4e8);
+  box-shadow:0 8px 22px rgba(55,25,5,.22),inset 0 0 0 1px rgba(224,119,34,.15);
+  overflow:hidden;animation:emblemPop .7s cubic-bezier(.2,.9,.25,1.2) both;
+}
+.album-emblem img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 2px 2px rgba(0,0,0,.12))}
+.album-team-banner{animation:bannerReveal .9s cubic-bezier(.2,.8,.2,1) both}
+.album-summary{animation:summaryReveal .65s .12s both}
+.album-summary-track span{position:relative;overflow:hidden}
+.album-summary-track span:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-100%);animation:progressShine 1.6s .7s ease-out}
+
+/* O tooltip fica fora da área da imagem e sobre os cards vizinhos. */
+.player-grid{overflow:visible;isolation:isolate}
+.player-sticker{position:relative;overflow:visible;z-index:0;opacity:0;transform:translateY(18px) scale(.97);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease,opacity .45s ease}
+.player-sticker.is-visible{opacity:1;transform:translateY(0) scale(1)}
+.player-sticker:hover,.player-sticker:focus-within{z-index:15;transform:translateY(-7px) scale(1.015);border-color:#f19a4a;box-shadow:0 9px 0 #f2d5bb,0 20px 34px rgba(71,41,13,.2)}
+.sticker-image-wrap{overflow:visible;isolation:isolate}
+.sticker-art{border-radius:9px}
+.sticker-action{z-index:4}
+.favorite-action.is-favorite{animation:heartPop .35s cubic-bezier(.2,.9,.25,1.4)}
+.sticker-image-wrap:after{content:"";position:absolute;inset:0;border-radius:9px;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.2),transparent 42%);opacity:0;transition:opacity .3s}
+.owned-sticker:hover .sticker-image-wrap:after{opacity:1}
+
+/* Espaços ainda não conquistados: imagem oficial de card bloqueado + atalho para a loja. */
+.locked-sticker{background:linear-gradient(150deg,#f3f0ed,#e8e3df);border-color:#c9beb4;box-shadow:0 5px 0 #d8cec5,0 10px 22px rgba(44,32,22,.08)}
+.locked-sticker:hover,.locked-sticker:focus-within{border-color:#b7a99d;box-shadow:0 8px 0 #d4c9bf,0 18px 30px rgba(44,32,22,.16)}
+.locked-card-link{display:block;color:inherit;text-decoration:none}
+.locked-sticker .sticker-image-wrap{background:#292929;aspect-ratio:3/4;overflow:hidden}
+.locked-art{object-fit:cover;filter:brightness(.88) saturate(.75);transition:transform .5s ease,filter .4s ease}
+.locked-sticker:hover .locked-art,.locked-sticker:focus-within .locked-art{transform:scale(1.055);filter:brightness(.62) saturate(.65)}
+.locked-shade{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:white;background:linear-gradient(180deg,rgba(12,12,12,.12),rgba(12,12,12,.42));text-shadow:0 2px 7px #000;transition:background .3s}
+.locked-shade svg{width:36px;height:36px;stroke-width:2.2;filter:drop-shadow(0 2px 4px #0008)}
+.locked-shade strong{font:900 12px Montserrat,sans-serif;letter-spacing:1.7px}
+.locked-shade small{font:600 10px Montserrat,sans-serif;opacity:.9}
+.locked-sticker:hover .locked-shade,.locked-sticker:focus-within .locked-shade{background:rgba(15,12,10,.5)}
+.locked-sticker .sticker-team-label{color:#8d8178}
+.locked-sticker .sticker-caption h3{color:#625951;font-size:16px}
+.locked-tooltip{position:absolute;left:50%;bottom:calc(100% + 10px);z-index:40;width:max-content;max-width:min(260px,80vw);padding:10px 13px;border-radius:9px;background:#211d1a;color:#fff;font:700 11px/1.45 Montserrat,sans-serif;text-align:center;box-shadow:0 7px 20px #0003;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,6px);transition:opacity .2s,transform .2s}
+.locked-tooltip:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#211d1a}
+.locked-sticker:hover .locked-tooltip,.locked-sticker:focus-within .locked-tooltip,.locked-sticker:focus .locked-tooltip{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dark-theme.album-page .locked-sticker{background:#302b27;border-color:#66584d;box-shadow:0 5px 0 #463a31,0 10px 22px #0003}
+.dark-theme.album-page .locked-sticker .sticker-caption h3{color:#eee}
+.dark-theme.album-page .locked-sticker .sticker-team-label{color:#c2aa96}
+.high-contrast.album-page .locked-sticker{border:2px solid #111}
+@keyframes emblemPop{from{opacity:0;transform:scale(.72) rotate(-8deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes bannerReveal{from{opacity:0;transform:translateX(35px)}to{opacity:1;transform:translateX(0)}}
+@keyframes summaryReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes progressShine{to{transform:translateX(100%)}}
+@keyframes heartPop{0%{transform:scale(.75)}65%{transform:scale(1.22)}100%{transform:scale(1)}}
+@media(max-width:720px){
+ .album-emblem{width:76px;height:76px;flex-basis:76px;padding:8px;border-radius:17px}
+ .locked-tooltip{max-width:210px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .player-sticker{opacity:1;transform:none}
+ .album-emblem,.album-team-banner,.album-summary,.album-summary-track span:after{animation:none}
+}
+
+/* Ferramentas de busca, raridade e ordenação */
+.album-tools{display:flex;align-items:flex-end;justify-content:flex-end;gap:10px;flex-wrap:wrap;min-width:min(100%,650px)}
+.album-search{width:min(390px,100%);height:54px;padding:0 18px;border-radius:30px;box-shadow:0 5px 18px rgba(75,43,17,.06)}
+.album-search input{font-size:14px}
+.album-filter,.album-sort{display:flex;flex-direction:column;gap:5px;color:#a05c22;font:800 9px Montserrat,sans-serif;letter-spacing:1px}
+.album-filter select,.album-sort select{height:42px;min-width:145px;padding:0 12px;border:1px solid #ead7c7;border-radius:22px;background:#fff;color:#3a3029;font:600 11px Montserrat,sans-serif;cursor:pointer;outline:none}
+.album-filter select:focus,.album-sort select:focus,.album-search:focus-within{border-color:#ed8a2e;box-shadow:0 0 0 3px rgba(237,138,46,.15)}
+.player-meta{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;margin-top:7px}
+.player-position{font:700 10px Montserrat,sans-serif;color:#6e6259}
+.rarity-badge{display:inline-flex;align-items:center;padding:5px 8px;border-radius:20px;font:800 9px Montserrat,sans-serif;letter-spacing:.3px;background:#eee7df;color:#5b4b3d}
+.rarity-legendaria{background:linear-gradient(100deg,#fff0b7,#f8d36a);color:#805000}.rarity-super-rara{background:#e9d8ff;color:#6536a1}.rarity-ultra-rara{background:#d9eaff;color:#245d9b}.rarity-rara{background:#d9f2e4;color:#236c48}
+.floating-card-tooltip{position:fixed;z-index:99999;max-width:min(260px,calc(100vw - 16px));padding:9px 12px;border-radius:8px;background:#211d1a;color:white;font:700 10px/1.35 Montserrat,sans-serif;box-shadow:0 7px 22px #0004;pointer-events:none;animation:tooltipIn .14s ease-out}
+.heart-burst-layer{position:fixed;left:50%;top:50%;z-index:99998;pointer-events:none}
+.burst-heart{position:absolute;left:0;top:0;color:#ed5274;font-size:clamp(19px,3vw,30px);text-shadow:0 3px 8px #a8173d44;animation:heartFly .9s cubic-bezier(.15,.7,.25,1) forwards;animation-delay:var(--delay,0ms)}
+@keyframes heartFly{0%{opacity:0;transform:translate(-50%,-50%) scale(.25) rotate(0)}15%{opacity:1;transform:translate(-50%,-50%) scale(1.2) rotate(var(--r))}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.7) rotate(var(--r))}}
+@keyframes tooltipIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.dark-theme.album-page .album-filter select,.dark-theme.album-page .album-sort select{background:#2b2622;color:#f5eee8;border-color:#5b493a}
+.dark-theme.album-page .player-position{color:#c9bdb3}
+@media(max-width:850px){.album-section-head{align-items:flex-start;flex-direction:column}.album-tools{width:100%;justify-content:flex-start}.album-search{width:100%;max-width:none}}
+@media(max-width:520px){.album-tools{display:grid;grid-template-columns:1fr 1fr}.album-search{grid-column:1/-1}.album-filter select,.album-sort select{min-width:0;width:100%}.player-meta{align-items:flex-start;flex-direction:column}}
+
+/* Ajustes de alinhamento, proporção e microinterações */
+.album-section-head{align-items:flex-end;gap:28px}
+.album-section-head>div:first-child{flex:1 1 360px;min-width:250px}
+.album-tools{flex:1 1 600px;min-width:0;display:grid;grid-template-columns:minmax(230px,1fr) auto;align-items:end;gap:14px}
+.album-search{width:100%;min-width:0;height:52px}
+.album-selects{display:grid;grid-template-columns:repeat(2,minmax(145px,1fr));gap:10px;align-items:end}
+.album-filter,.album-sort{min-width:0}
+.album-filter select,.album-sort select{width:100%;min-width:0;height:52px;font-size:12px}
+.player-grid{grid-auto-rows:1fr;align-items:stretch;gap:22px}
+.player-sticker{height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.sticker-image-wrap{width:100%;aspect-ratio:3/4;flex:none;overflow:hidden}
+.sticker-art{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.sticker-caption{display:flex;flex:1;flex-direction:column;padding:12px 5px 2px;min-height:112px}
+.sticker-caption h3{line-height:1.18;min-height:2.36em;display:flex;align-items:flex-start}
+.player-meta{margin-top:auto;padding-top:8px;min-height:30px}
+.favorite-action{transform-origin:center}
+.favorite-action.is-favorite{animation:favoriteConfirm .48s cubic-bezier(.2,.9,.25,1.45)}
+.favorite-action:active{transform:scale(.88)}
+.sticker-action{transition:transform .22s cubic-bezier(.2,.8,.2,1),background .22s,color .22s,box-shadow .22s}
+.sticker-action:hover{transform:scale(1.13) rotate(-5deg);box-shadow:0 5px 13px #28190e35}
+.album-search,.album-filter select,.album-sort select{transition:border-color .2s,box-shadow .2s,transform .2s}
+.album-search:focus-within,.album-filter select:focus,.album-sort select:focus{transform:translateY(-2px)}
+@keyframes favoriteConfirm{0%{transform:scale(.72)}55%{transform:scale(1.22)}100%{transform:scale(1)}}
+@media(max-width:1050px){.album-section-head{align-items:flex-start;flex-direction:column}.album-tools{width:100%;flex:1 1 auto}}
+@media(max-width:720px){.album-tools{grid-template-columns:1fr;gap:10px}.album-search{max-width:none}.album-selects{grid-template-columns:repeat(2,minmax(0,1fr))}.album-filter select,.album-sort select{height:45px}.player-sticker{height:100%}.sticker-caption{min-height:108px}}
+@media(max-width:420px){.album-selects{grid-template-columns:1fr 1fr;gap:7px}.album-filter select,.album-sort select{font-size:10px;padding:0 8px}.player-grid{gap:11px}.sticker-caption h3{font-size:15px}}
+.locked-card-link{display:flex;flex:1;flex-direction:column}
+.locked-card-link .sticker-caption{flex:1}
+
+
+/* V5 — tooltips externos e filtros com tipografia reforçada */
+.floating-card-tooltip{position:fixed;z-index:999999;display:block;width:max-content;max-width:min(260px,calc(100vw - 16px));padding:9px 12px;border:1px solid rgba(255,255,255,.08);border-radius:8px;background:#211d1a;color:#fff;font:800 11px/1.3 Montserrat,sans-serif;letter-spacing:.1px;text-align:center;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.25);pointer-events:none;animation:tooltipIn .16s ease-out}
+.floating-card-tooltip[hidden]{display:none}
+.floating-card-tooltip:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#211d1a}
+.floating-card-tooltip.tooltip-below:after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:#211d1a}
+.album-filter,.album-sort{font:900 10px Montserrat,sans-serif;letter-spacing:1.15px;gap:6px}
+.album-filter select,.album-sort select{appearance:none;-webkit-appearance:none;width:100%;min-width:0;height:52px;padding:0 34px 0 16px;border:1px solid #e6d5c6;border-radius:28px;background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%233a3029' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;color:#302923;font:800 13px Montserrat,sans-serif;letter-spacing:-.15px;cursor:pointer}
+.album-filter select:focus,.album-sort select:focus{border-color:#ed8a2e;box-shadow:0 0 0 3px rgba(237,138,46,.15)}
+.dark-theme.album-page .album-filter select,.dark-theme.album-page .album-sort select{background-color:#2b2622;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23f5eee8' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");color:#f5eee8}
+@media(max-width:420px){.album-filter select,.album-sort select{font-size:11px;padding-left:11px;padding-right:29px;background-position:right 10px center}}
+
+
+/* Paleta oficial de raridade dos cards */
+.rarity-badge.rarity-comum{background:#A6A6A6;color:#252525}
+.rarity-badge.rarity-incomum{background:#43A66B;color:#fff}
+.rarity-badge.rarity-rara{background:#3989D6;color:#fff}
+.rarity-badge.rarity-super-rara{background:#9656CC;color:#fff}
+.rarity-badge.rarity-legendaria{background:#E5A52B;color:#3b2900}
+.rarity-badge.rarity-ultra-rara{background:#E85B68;color:#fff}

@@ -1,0 +1,18 @@
+/* Página FAVORITOS — complementa album.css / minhacolecao.css */
+.fav-emblem{color:#e0476a;background:#fff}
+.fav-emblem svg{width:58px;height:58px;fill:#e0476a;stroke:#e0476a}
+.fav-hero .album-hero-copy{max-width:70%}
+.fav-card .fav-open{display:block;width:100%;height:100%;outline-offset:-3px}
+.fav-card .fav-open img{width:100%;height:100%;object-fit:cover;display:block}
+.fav-card .sticker-caption h3 a{color:inherit}
+.fav-card .sticker-caption h3 a:hover{text-decoration:underline}
+.fav-card.is-leaving{opacity:0!important;transform:scale(.85) rotate(-3deg)!important;transition:opacity .35s ease,transform .35s ease}
+.fav-card .sticker-action{z-index:3}
+.fav-empty{display:grid;justify-items:center;gap:6px;padding:46px 20px;text-align:center;border:2px dashed #efc49e;border-radius:20px;background:#fffaf5}
+.fav-empty[hidden]{display:none}
+.fav-empty>svg{width:54px;height:54px;color:#e0476a}
+.fav-empty h3{margin:6px 0 0;font:900 20px Montserrat,sans-serif}
+.fav-empty p{max-width:430px;margin:0 0 12px;font:500 14px/1.5 Montserrat,sans-serif}
+.fav-empty-btn{background:var(--orange,#ff7900)!important;color:#fff!important}
+.dark-theme .fav-empty{background:#28231f;border-color:#59412e}
+@media(max-width:720px){.fav-hero .album-hero-copy{max-width:100%}.fav-emblem svg{width:38px;height:38px}}

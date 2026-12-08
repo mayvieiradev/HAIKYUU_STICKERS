@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogador | HAIKYUU STICKERS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <!-- Controle do menu lateral (HTML + CSS, sem JavaScript) -->
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+  <header class="topbar">
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="brand-mark" href="inicial.html" aria-label="Haikyuu Stickers — Início"><img src="logo-haikyuustickers.png" alt="Logo Haikyuu Stickers"></a>
+      <a class="nav-button" href="inicial.html"><i data-lucide="house"></i><span>Início</span></a>
+      <a class="nav-button" href="colecao.html"><i data-lucide="layers"></i><span>Coleção</span></a>
+      <a class="nav-button active" href="favoritos.html"><i data-lucide="heart"></i><span>Favoritos</span></a>
+      <a class="nav-button" href="loja.html"><i data-lucide="shopping-bag"></i><span>Loja</span></a>
+      <a class="nav-button" href="carrinho.html"><i data-lucide="shopping-cart"></i><span>Carrinho</span></a>
+    </nav>
+
+    <div class="header-right">
+      <div class="quick-tools" aria-label="Personalização e acessibilidade">
+        <button class="tool-button" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema">
+          <i data-lucide="moon"></i>
+        </button>
+        <button class="tool-button" id="font-decrease" type="button" aria-label="Diminuir texto" title="Diminuir texto">A−</button>
+        <button class="tool-button" id="font-increase" type="button" aria-label="Aumentar texto" title="Aumentar texto">A+</button>
+        <button class="tool-button" id="contrast-toggle" type="button" aria-label="Ativar alto contraste" title="Alto contraste">
+          <i data-lucide="contrast"></i>
+        </button>
+      </div>
+      <!-- BOTÃO: leva à página de perfil (altere o destino em href) -->
+      <a class="profile-button" href="PerfilUsuario.html" aria-label="Abrir meu perfil">
+        
+        <span class="profile-image image-placeholder avatar"><img src="iconperfilLEVI.jpe" alt=""></span>
+      </a>
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">☰</label>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="breadcrumb"><a href="colecao.html">Coleção</a> &gt; <span id="breadcrumb-player" aria-current="page">Jogador</span></div>
+
+    <!-- 1. BANNER PRINCIPAL -->
+    <section class="hero">
+      <div class="hero-decoration decor-top"></div>
+      <div class="hero-decoration decor-bottom"></div>
+      
+      <div class="image-placeholder mini mini-one"><img id="player-mini-one" src="" alt=""></div>
+      <div class="image-placeholder mini mini-two"><img id="player-mini-two" src="" alt=""></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">COLEÇÃO / PERFIL DO JOGADOR</p>
+        <h1 id="player-name">JOGADOR</h1>
+        <button type="button" class="player-page-favorite" id="player-page-favorite" aria-pressed="false" aria-label="Adicionar personagem aos favoritos"><i data-lucide="heart"></i><span>Adicionar aos favoritos</span></button>
+        <p class="hero-role" id="player-role"></p>
+        <p class="hero-description" id="player-description"></p>
+      </div>
+
+      <!-- IMAGEM PRINCIPAL: personagem em corpo inteiro, preferencialmente PNG sem fundo -->
+      <div class="hero-character image-placeholder">
+        <img id="player-hero" src="" alt="">
+      </div>
+      <!-- IMAGEM: personagem/chibi decorativo na parte inferior -->
+      <div class="hero-chibi">
+            <img id="player-chibi" src="" alt="">
+        </div>
+    </section>
+
+    <!-- 2. FICHA TÉCNICA -->
+    <section class="profile-section">
+      <!-- PHOTOCARD COM EFEITO FLIP: frente e verso -->
+      <div class="character-card" id="character-card" tabindex="0" role="button"
+           aria-pressed="false"
+           aria-label="Photocard do jogador. Passe o mouse ou toque para virar.">
+        <div class="character-card-inner">
+          <div class="character-card-face character-card-front">
+            <img id="player-card-front" src="" alt="">
+          </div>
+          <div class="character-card-face character-card-back">
+            <img id="player-card-back" src="" alt="">
+          </div>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="section-ribbon">
+          <img id="player-team-logo" src="" alt="">
+         
+          <h2 id="player-info-name">JOGADOR</h2>
+        </div>
+
+        <dl class="facts" id="player-facts">
+          
+          <div class="fact"><dt>NÍVEL DE RARIDADE</dt><dd id="fact-rarity" class="highlight"></dd></div>
+          <div class="fact"><dt>POSIÇÃO</dt><dd id="fact-position"></dd></div>
+          <div class="fact"><dt>NÚMERO</dt><dd id="fact-number"></dd></div>
+          <div class="fact"><dt>ALTURA</dt><dd id="fact-height"></dd></div>
+          <div class="fact"><dt>PESO</dt><dd id="fact-weight"></dd></div>
+          <div class="fact"><dt>ANIVERSÁRIO</dt><dd id="fact-birthday"></dd></div>
+          <div class="fact"><dt>COMIDA FAVORITA</dt><dd id="fact-food"></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 3. CLASSIFICAÇÃO DE HABILIDADES -->
+    <section class="skills-panel">
+      <!-- IMAGEM: personagem em pose de vôlei, preferencialmente PNG sem fundo -->
+      <div class="skills-character image-placeholder">
+        <img id="player-skills-image" src="" alt="">
+      </div>
+
+      <div class="skills-content">
+        <h2 class="orange-ribbon">SKILL RATING</h2>
+        <div id="player-skills-list"></div>
+      </div>
+    </section>
+
+    <!-- 4. GALERIA DO PERSONAGEM -->
+    <section class="gallery-section">
+      <h2>GALERIA DO PERSONAGEM</h2>
+      <div class="gallery" id="player-gallery" aria-label="Galeria de imagens do jogador">
+        <button class="gallery-arrow" id="gallery-prev" type="button" aria-label="Imagem anterior">
+          <i data-lucide="chevron-left"></i>
+        </button>
+        <div class="gallery-stage" id="gallery-track"></div>
+        <button class="gallery-arrow" id="gallery-next" type="button" aria-label="Próxima imagem">
+          <i data-lucide="chevron-right"></i>
+        </button>
+      </div>
+      <div class="gallery-dots" id="gallery-dots" aria-label="Selecionar imagem"></div>
+      <p class="gallery-note">Use as setas, os indicadores ou clique em uma foto para navegar pela galeria.</p>
+    </section>
+  </main>
+
+  <section class="player-insight-section" aria-labelledby="player-insight-heading">
+    <div class="player-insight-card">
+      <span class="player-insight-kicker">ANÁLISE DO JOGADOR</span>
+      <h2 id="player-insight-heading">PERFIL EM QUADRA</h2>
+      <h3 id="player-insight-title"></h3>
+      <p id="player-insight-text"></p>
+      <div class="player-strengths"><span>DESTAQUES</span><strong id="player-strengths"></strong></div>
+    </div>
+  </section>
+
+  <!-- Fundo escuro e menu lateral -->
+  <label for="menu-toggle" class="menu-overlay" aria-label="Fechar menu"></label>
+  <aside class="side-menu" aria-label="Menu lateral">
+    <div class="menu-heading">MENU</div>
+    <nav>
+              <a href="inicial.html">
+                <i data-lucide="house"></i>
+                <span>INÍCIO</span>
+              </a>
+
+              <a href="colecao.html">
+                <i data-lucide="layers"></i>
+                <span>COLEÇÃO</span>
+                  </a>
+
+              <a class="menu-current" href="favoritos.html">
+                  <i data-lucide="heart"></i>
+                  <span>FAVORITOS</span>
+              </a>
+
+              <a href="loja.html">
+                <i data-lucide="shopping-bag"></i>
+                <span>LOJA</span>
+              </a>
+
+              <a href="carrinho.html"><i data-lucide="shopping-cart"></i><span>CARRINHO</span></a>
+
+              <a href="PerfilUsuario.html">
+                <i data-lucide="user-round"></i>
+                <span>MEU PERFIL</span>
+              </a>
+
+              
+
+              <a href="Configuracoes.html">
+                <i data-lucide="settings"></i>
+                <span>CONFIGURAÇÕES</span>
+              </a>
+
+              <a href="sobre.html">
+                <i data-lucide="info"></i>
+                <span>SOBRE O PROJETO</span>
+              </a>
+</nav>
+    <label for="menu-toggle" class="close-menu">
+    <span>FECHAR MENU</span>
+    <i data-lucide="x"></i>
+</label>
+  </aside>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h2>CONTATO E REDES</h2>
+      <div class="footer-socials" aria-label="Contato e redes sociais">
+        <a href="https://www.instagram.com/haikyuustickers?evlk=cmljbDZlbnpwd3Jkn" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:contato@example.com" aria-label="E-mail" title="E-mail">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6 8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 8.2c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.9 1.2 1.5 2.1 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.6.5-1-.1-2.4-.8-3.7-1.9-1.1-1-1.9-2.3-2.1-3.3-.1-.8.1-1.6.5-2.2Z" fill="currentColor"/></svg>
+        </a>
+        <a class="footer-github-link" href="https://github.com/mayvieiradev" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Mayara Vieira" title="GitHub de Mayara"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Mayara Vieira</span></a><a class="footer-github-link" href="https://github.com/iszastar" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Isabela Borges" title="GitHub de Isabela"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>Isabela Borges</span></a>
+      </div>
+      <p class="copyright">© 2026 <strong>MAYBEL TECHNOLOGY</strong> · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="https://unpkg.com/lucide@latest"></script><script src="catalogo.js"></script><script src="extras.js"></script>
+  <script src="jogador.js"></script>
+  <script src="script.js"></script>
+<script src="idioma-global.js"></script>
+</body>
+</html>

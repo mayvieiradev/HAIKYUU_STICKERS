@@ -1,0 +1,134 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entrar | Haikyuu Stickers</title>
+
+    <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+
+<body>
+
+<main class="login-shell">
+
+    <!-- LOGO -->
+    <a class="brand" href="inicial.html" aria-label="Haikyuu Stickers — início">
+        <img src="logo-haikyuustickers.png" alt="Haikyuu Stickers">
+        <span>HAIKYUU <b>STICKERS</b></span>
+    </a>
+
+    <!-- CARD DE LOGIN -->
+    <section class="login-card" aria-labelledby="login-title">
+
+        <!-- PAINEL VISUAL -->
+        <div class="visual" aria-hidden="true">
+            <div class="court-lines"></div>
+            <span class="volley">VOLLEY<br>CLUB</span>
+            <img src="Haikyuu-PNG-Picture.png" alt="">
+        </div>
+
+        <!-- FORMULÁRIO -->
+        <div class="form-area">
+
+            <div class="eyebrow">SUA COLEÇÃO TE ESPERA</div>
+
+            <h1 id="login-title">
+                Que bom te ver<br>
+                <span>de volta!</span>
+            </h1>
+
+            <p class="intro">
+                Entre na sua conta e continue completando seu álbum.
+            </p>
+
+            <form id="login-form">
+
+                <!-- E-MAIL -->
+                <label for="identity">E-mail</label>
+
+                <input
+                    id="identity"
+                    name="identity"
+                    type="email"
+                    autocomplete="username"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <!-- SENHA -->
+                <div class="password-label">
+                    <label for="password">Senha</label>
+                    <a href="#recuperar" id="forgot">
+                        Esqueci minha senha
+                    </a>
+                </div>
+
+                <div class="password-wrap">
+
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        autocomplete="current-password"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="toggle-password"
+                        aria-label="Mostrar senha"
+                        aria-pressed="false"
+                    >
+                         👁
+                    </button>
+
+                </div>
+
+                <!-- MENSAGEM DE ERRO OU SUCESSO -->
+                <div
+                    id="message"
+                    class="message"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+                <!-- BOTÃO ENTRAR -->
+                <button class="submit" type="submit">
+                    Entrar
+                    <span aria-hidden="true">→</span>
+                </button>
+
+            </form>
+
+            <!-- CADASTRO -->
+            <p class="signup">
+                Ainda não tem uma conta?
+                <a href="#cadastro" id="create-account">Criar conta</a>
+            </p>
+
+            <!-- VOLTAR -->
+           
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        Feito para quem ama vôlei, personagens e figurinhas.
+        <span>★</span>
+    </footer>
+
+</main>
+
+<script src="login.js"></script>
+
+<script src="extras.js"></script>
+<script src="idioma-global.js"></script>
+</body>
+</html>
